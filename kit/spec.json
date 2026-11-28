@@ -1,284 +1,157 @@
 {
  "posts": [
   {
-   "id": "2026-11-27",
-   "caption": "New Music Friday, Black Friday edition 🛍️\n\nJorja Smith gave her album an afterparty with JME, D Double E and Katy B, the Stones added five new songs, and blackbear dropped a mixtape on his birthday. Nelly Furtado put out new versions of her Loose songs with Adam Tendler. Two to know: Star's Revenge, with members of Geese and Sunflower Bean, and Priya Ragu, back with her second album, Madras.\n\nWhich one is getting the most plays from you this weekend?\n\nLove finding artists before everyone else? Try the Riffex beta, link in bio.\n\n#newmusicfriday #newmusic #jorjasmith #blackbear #indiemusic",
+   "id": "2026-11-28",
+   "caption": "Four projects from this week you might've missed 🔦\n\nMolly Santana dropped Black Punk on Thanksgiving night, her first album since signing with Epic. London band Spanish Horses put out their debut EP, Termanology and Jon Connor made a whole album together, and Bristol's Datkid came through with 18 new songs on High Focus.\n\nWhich one are you running first this weekend?\n\nFind artists before everyone else and back them early. Join the waitlist at riffex.app.\n\n#undergroundhiphop #newmusic #indierock #ukhiphop #risingartists",
    "slides": [
     {
      "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this week",
-     "sub": "Swipe through what just came out",
+     "cat": "Rising",
+     "title": "Under the radar",
+     "sub": "Out this Thanksgiving week",
      "index": 0,
-     "ask": "Grime remix or the original?",
+     "ask": "Which Black Punk song hits hardest?",
      "items": [
       {
-       "img": "assets/jorja.jpg",
-       "kicker": "What Are The Odds (The Afterparty)",
-       "artist": "Jorja Smith",
-       "line": "Deluxe · feat. JME, D Double E, Katy B"
+       "img": "assets/molly.jpg",
+       "kicker": "Black Punk",
+       "artist": "Molly Santana",
+       "line": "Album · 13 songs · Epic"
       },
       {
-       "img": "assets/stones.jpg",
-       "kicker": "Foreign Tongues, Loose Lips",
-       "artist": "The Rolling Stones",
-       "line": "Deluxe · 5 new songs"
+       "img": "assets/horses.jpg",
+       "kicker": "Small Notions",
+       "artist": "Spanish Horses",
+       "line": "Debut EP · 6 songs"
       },
       {
-       "img": "assets/bb.jpg",
-       "kicker": "analogue_OFF",
-       "artist": "blackbear",
-       "line": "Mixtape · feat. Lefty Gunplay, Perry Maysun"
+       "img": "assets/breakbread.jpg",
+       "kicker": "Break Bread",
+       "artist": "Termanology & Jon Connor",
+       "line": "Album · feat. Reks, Marv Won, Kid Vishis"
       },
       {
-       "img": "assets/nelly.jpg",
-       "kicker": "The Shadow Sessions: Songs From Loose",
-       "artist": "Nelly Furtado",
-       "line": "Album · with Adam Tendler"
-      },
-      {
-       "img": "assets/stars.jpg",
-       "kicker": "Star's Revenge II",
-       "artist": "Star's Revenge",
-       "line": "Geese + Sunflower Bean members"
-      },
-      {
-       "img": "assets/priya.jpg",
-       "kicker": "Madras",
-       "artist": "Priya Ragu",
-       "line": "Album · 12 songs · out Nov 26"
+       "img": "assets/datkid.jpg",
+       "kicker": "Very Heavy Lead",
+       "artist": "Datkid",
+       "line": "Album · 18 songs · High Focus"
       }
      ]
     },
     {
      "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this week",
-     "sub": "Swipe through what just came out",
+     "cat": "Rising",
+     "title": "Under the radar",
+     "sub": "Out this Thanksgiving week",
      "index": 1,
-     "ask": "Which new Stones song is your favorite?",
+     "ask": "Which Small Notions song is your favorite?",
      "items": [
       {
-       "img": "assets/jorja.jpg",
-       "kicker": "What Are The Odds (The Afterparty)",
-       "artist": "Jorja Smith",
-       "line": "Deluxe · feat. JME, D Double E, Katy B"
+       "img": "assets/molly.jpg",
+       "kicker": "Black Punk",
+       "artist": "Molly Santana",
+       "line": "Album · 13 songs · Epic"
       },
       {
-       "img": "assets/stones.jpg",
-       "kicker": "Foreign Tongues, Loose Lips",
-       "artist": "The Rolling Stones",
-       "line": "Deluxe · 5 new songs"
+       "img": "assets/horses.jpg",
+       "kicker": "Small Notions",
+       "artist": "Spanish Horses",
+       "line": "Debut EP · 6 songs"
       },
       {
-       "img": "assets/bb.jpg",
-       "kicker": "analogue_OFF",
-       "artist": "blackbear",
-       "line": "Mixtape · feat. Lefty Gunplay, Perry Maysun"
+       "img": "assets/breakbread.jpg",
+       "kicker": "Break Bread",
+       "artist": "Termanology & Jon Connor",
+       "line": "Album · feat. Reks, Marv Won, Kid Vishis"
       },
       {
-       "img": "assets/nelly.jpg",
-       "kicker": "The Shadow Sessions: Songs From Loose",
-       "artist": "Nelly Furtado",
-       "line": "Album · with Adam Tendler"
-      },
-      {
-       "img": "assets/stars.jpg",
-       "kicker": "Star's Revenge II",
-       "artist": "Star's Revenge",
-       "line": "Geese + Sunflower Bean members"
-      },
-      {
-       "img": "assets/priya.jpg",
-       "kicker": "Madras",
-       "artist": "Priya Ragu",
-       "line": "Album · 12 songs · out Nov 26"
+       "img": "assets/datkid.jpg",
+       "kicker": "Very Heavy Lead",
+       "artist": "Datkid",
+       "line": "Album · 18 songs · High Focus"
       }
      ]
     },
     {
      "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this week",
-     "sub": "Swipe through what just came out",
+     "cat": "Rising",
+     "title": "Under the radar",
+     "sub": "Out this Thanksgiving week",
      "index": 2,
-     "ask": "Which blackbear era are you in?",
+     "ask": "Which feature are you skipping to?",
      "items": [
       {
-       "img": "assets/jorja.jpg",
-       "kicker": "What Are The Odds (The Afterparty)",
-       "artist": "Jorja Smith",
-       "line": "Deluxe · feat. JME, D Double E, Katy B"
+       "img": "assets/molly.jpg",
+       "kicker": "Black Punk",
+       "artist": "Molly Santana",
+       "line": "Album · 13 songs · Epic"
       },
       {
-       "img": "assets/stones.jpg",
-       "kicker": "Foreign Tongues, Loose Lips",
-       "artist": "The Rolling Stones",
-       "line": "Deluxe · 5 new songs"
+       "img": "assets/horses.jpg",
+       "kicker": "Small Notions",
+       "artist": "Spanish Horses",
+       "line": "Debut EP · 6 songs"
       },
       {
-       "img": "assets/bb.jpg",
-       "kicker": "analogue_OFF",
-       "artist": "blackbear",
-       "line": "Mixtape · feat. Lefty Gunplay, Perry Maysun"
+       "img": "assets/breakbread.jpg",
+       "kicker": "Break Bread",
+       "artist": "Termanology & Jon Connor",
+       "line": "Album · feat. Reks, Marv Won, Kid Vishis"
       },
       {
-       "img": "assets/nelly.jpg",
-       "kicker": "The Shadow Sessions: Songs From Loose",
-       "artist": "Nelly Furtado",
-       "line": "Album · with Adam Tendler"
-      },
-      {
-       "img": "assets/stars.jpg",
-       "kicker": "Star's Revenge II",
-       "artist": "Star's Revenge",
-       "line": "Geese + Sunflower Bean members"
-      },
-      {
-       "img": "assets/priya.jpg",
-       "kicker": "Madras",
-       "artist": "Priya Ragu",
-       "line": "Album · 12 songs · out Nov 26"
+       "img": "assets/datkid.jpg",
+       "kicker": "Very Heavy Lead",
+       "artist": "Datkid",
+       "line": "Album · 18 songs · High Focus"
       }
      ]
     },
     {
      "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this week",
-     "sub": "Swipe through what just came out",
+     "cat": "Rising",
+     "title": "Under the radar",
+     "sub": "Out this Thanksgiving week",
      "index": 3,
-     "ask": "Maneater on piano: yes or no?",
+     "ask": "Who's been on Datkid since Split Prophets?",
      "items": [
       {
-       "img": "assets/jorja.jpg",
-       "kicker": "What Are The Odds (The Afterparty)",
-       "artist": "Jorja Smith",
-       "line": "Deluxe · feat. JME, D Double E, Katy B"
+       "img": "assets/molly.jpg",
+       "kicker": "Black Punk",
+       "artist": "Molly Santana",
+       "line": "Album · 13 songs · Epic"
       },
       {
-       "img": "assets/stones.jpg",
-       "kicker": "Foreign Tongues, Loose Lips",
-       "artist": "The Rolling Stones",
-       "line": "Deluxe · 5 new songs"
+       "img": "assets/horses.jpg",
+       "kicker": "Small Notions",
+       "artist": "Spanish Horses",
+       "line": "Debut EP · 6 songs"
       },
       {
-       "img": "assets/bb.jpg",
-       "kicker": "analogue_OFF",
-       "artist": "blackbear",
-       "line": "Mixtape · feat. Lefty Gunplay, Perry Maysun"
+       "img": "assets/breakbread.jpg",
+       "kicker": "Break Bread",
+       "artist": "Termanology & Jon Connor",
+       "line": "Album · feat. Reks, Marv Won, Kid Vishis"
       },
       {
-       "img": "assets/nelly.jpg",
-       "kicker": "The Shadow Sessions: Songs From Loose",
-       "artist": "Nelly Furtado",
-       "line": "Album · with Adam Tendler"
-      },
-      {
-       "img": "assets/stars.jpg",
-       "kicker": "Star's Revenge II",
-       "artist": "Star's Revenge",
-       "line": "Geese + Sunflower Bean members"
-      },
-      {
-       "img": "assets/priya.jpg",
-       "kicker": "Madras",
-       "artist": "Priya Ragu",
-       "line": "Album · 12 songs · out Nov 26"
+       "img": "assets/datkid.jpg",
+       "kicker": "Very Heavy Lead",
+       "artist": "Datkid",
+       "line": "Album · 18 songs · High Focus"
       }
      ]
     },
     {
-     "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this week",
-     "sub": "Swipe through what just came out",
-     "index": 4,
-     "ask": "Geese fans, heard Star's Revenge yet?",
-     "items": [
-      {
-       "img": "assets/jorja.jpg",
-       "kicker": "What Are The Odds (The Afterparty)",
-       "artist": "Jorja Smith",
-       "line": "Deluxe · feat. JME, D Double E, Katy B"
-      },
-      {
-       "img": "assets/stones.jpg",
-       "kicker": "Foreign Tongues, Loose Lips",
-       "artist": "The Rolling Stones",
-       "line": "Deluxe · 5 new songs"
-      },
-      {
-       "img": "assets/bb.jpg",
-       "kicker": "analogue_OFF",
-       "artist": "blackbear",
-       "line": "Mixtape · feat. Lefty Gunplay, Perry Maysun"
-      },
-      {
-       "img": "assets/nelly.jpg",
-       "kicker": "The Shadow Sessions: Songs From Loose",
-       "artist": "Nelly Furtado",
-       "line": "Album · with Adam Tendler"
-      },
-      {
-       "img": "assets/stars.jpg",
-       "kicker": "Star's Revenge II",
-       "artist": "Star's Revenge",
-       "line": "Geese + Sunflower Bean members"
-      },
-      {
-       "img": "assets/priya.jpg",
-       "kicker": "Madras",
-       "artist": "Priya Ragu",
-       "line": "Album · 12 songs · out Nov 26"
-      }
-     ]
-    },
-    {
-     "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this week",
-     "sub": "Swipe through what just came out",
-     "index": 5,
-     "ask": "Who's been on Priya Ragu since Santhosam?",
-     "items": [
-      {
-       "img": "assets/jorja.jpg",
-       "kicker": "What Are The Odds (The Afterparty)",
-       "artist": "Jorja Smith",
-       "line": "Deluxe · feat. JME, D Double E, Katy B"
-      },
-      {
-       "img": "assets/stones.jpg",
-       "kicker": "Foreign Tongues, Loose Lips",
-       "artist": "The Rolling Stones",
-       "line": "Deluxe · 5 new songs"
-      },
-      {
-       "img": "assets/bb.jpg",
-       "kicker": "analogue_OFF",
-       "artist": "blackbear",
-       "line": "Mixtape · feat. Lefty Gunplay, Perry Maysun"
-      },
-      {
-       "img": "assets/nelly.jpg",
-       "kicker": "The Shadow Sessions: Songs From Loose",
-       "artist": "Nelly Furtado",
-       "line": "Album · with Adam Tendler"
-      },
-      {
-       "img": "assets/stars.jpg",
-       "kicker": "Star's Revenge II",
-       "artist": "Star's Revenge",
-       "line": "Geese + Sunflower Bean members"
-      },
-      {
-       "img": "assets/priya.jpg",
-       "kicker": "Madras",
-       "artist": "Priya Ragu",
-       "line": "Album · 12 songs · out Nov 26"
-      }
-     ]
+     "type": "question",
+     "cat": "Your turn",
+     "question": "Who's your best<br>find of 2026?",
+     "sub": "The artist you were playing before anyone else.",
+     "imgs": [
+      "assets/molly.jpg",
+      "assets/horses.jpg",
+      "assets/breakbread.jpg",
+      "assets/datkid.jpg"
+     ],
+     "ask": "Who did you hear first?"
     }
    ]
   }
