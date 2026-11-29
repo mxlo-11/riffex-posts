@@ -1,157 +1,73 @@
 {
  "posts": [
   {
-   "id": "2026-11-28",
-   "caption": "Four projects from this week you might've missed 🔦\n\nMolly Santana dropped Black Punk on Thanksgiving night, her first album since signing with Epic. London band Spanish Horses put out their debut EP, Termanology and Jon Connor made a whole album together, and Bristol's Datkid came through with 18 new songs on High Focus.\n\nWhich one are you running first this weekend?\n\nFind artists before everyone else and back them early. Join the waitlist at riffex.app.\n\n#undergroundhiphop #newmusic #indierock #ukhiphop #risingartists",
+   "id": "pick",
+   "caption": "",
    "slides": [
     {
-     "type": "carousel",
-     "cat": "Rising",
-     "title": "Under the radar",
-     "sub": "Out this Thanksgiving week",
-     "index": 0,
-     "ask": "Which Black Punk song hits hardest?",
+     "type": "pick",
+     "cat": "Pick one",
+     "title": "Friday's big three.<br>Pick one.",
+     "sub": "All out Nov 27",
+     "panel_note": "1 vote each",
+     "ask": "Jorja, the Stones or Nelly?",
      "items": [
       {
-       "img": "assets/molly.jpg",
-       "kicker": "Black Punk",
-       "artist": "Molly Santana",
-       "line": "Album · 13 songs · Epic"
+       "img": "assets/jorja.jpg",
+       "artist": "Jorja Smith",
+       "title": "What Are The Odds (The Afterparty)"
       },
       {
-       "img": "assets/horses.jpg",
-       "kicker": "Small Notions",
-       "artist": "Spanish Horses",
-       "line": "Debut EP · 6 songs"
+       "img": "assets/stones.jpg",
+       "artist": "The Rolling Stones",
+       "title": "Foreign Tongues, Loose Lips"
       },
       {
-       "img": "assets/breakbread.jpg",
-       "kicker": "Break Bread",
-       "artist": "Termanology & Jon Connor",
-       "line": "Album · feat. Reks, Marv Won, Kid Vishis"
-      },
-      {
-       "img": "assets/datkid.jpg",
-       "kicker": "Very Heavy Lead",
-       "artist": "Datkid",
-       "line": "Album · 18 songs · High Focus"
+       "img": "assets/nelly.jpg",
+       "artist": "Nelly Furtado",
+       "title": "The Shadow Sessions: Songs From Loose"
       }
      ]
     },
     {
-     "type": "carousel",
-     "cat": "Rising",
-     "title": "Under the radar",
-     "sub": "Out this Thanksgiving week",
-     "index": 1,
-     "ask": "Which Small Notions song is your favorite?",
+     "type": "pick",
+     "cat": "Pick one",
+     "title": "The underground.<br>Pick one.",
+     "sub": "Three you might have missed this week",
+     "panel_note": "1 vote each",
+     "ask": "Which one is staying in rotation?",
      "items": [
       {
        "img": "assets/molly.jpg",
-       "kicker": "Black Punk",
        "artist": "Molly Santana",
-       "line": "Album · 13 songs · Epic"
+       "title": "Black Punk"
       },
       {
-       "img": "assets/horses.jpg",
-       "kicker": "Small Notions",
+       "img": "assets/spanish.jpg",
        "artist": "Spanish Horses",
-       "line": "Debut EP · 6 songs"
-      },
-      {
-       "img": "assets/breakbread.jpg",
-       "kicker": "Break Bread",
-       "artist": "Termanology & Jon Connor",
-       "line": "Album · feat. Reks, Marv Won, Kid Vishis"
+       "title": "Small Notions"
       },
       {
        "img": "assets/datkid.jpg",
-       "kicker": "Very Heavy Lead",
        "artist": "Datkid",
-       "line": "Album · 18 songs · High Focus"
-      }
-     ]
-    },
-    {
-     "type": "carousel",
-     "cat": "Rising",
-     "title": "Under the radar",
-     "sub": "Out this Thanksgiving week",
-     "index": 2,
-     "ask": "Which feature are you skipping to?",
-     "items": [
-      {
-       "img": "assets/molly.jpg",
-       "kicker": "Black Punk",
-       "artist": "Molly Santana",
-       "line": "Album · 13 songs · Epic"
-      },
-      {
-       "img": "assets/horses.jpg",
-       "kicker": "Small Notions",
-       "artist": "Spanish Horses",
-       "line": "Debut EP · 6 songs"
-      },
-      {
-       "img": "assets/breakbread.jpg",
-       "kicker": "Break Bread",
-       "artist": "Termanology & Jon Connor",
-       "line": "Album · feat. Reks, Marv Won, Kid Vishis"
-      },
-      {
-       "img": "assets/datkid.jpg",
-       "kicker": "Very Heavy Lead",
-       "artist": "Datkid",
-       "line": "Album · 18 songs · High Focus"
-      }
-     ]
-    },
-    {
-     "type": "carousel",
-     "cat": "Rising",
-     "title": "Under the radar",
-     "sub": "Out this Thanksgiving week",
-     "index": 3,
-     "ask": "Who's been on Datkid since Split Prophets?",
-     "items": [
-      {
-       "img": "assets/molly.jpg",
-       "kicker": "Black Punk",
-       "artist": "Molly Santana",
-       "line": "Album · 13 songs · Epic"
-      },
-      {
-       "img": "assets/horses.jpg",
-       "kicker": "Small Notions",
-       "artist": "Spanish Horses",
-       "line": "Debut EP · 6 songs"
-      },
-      {
-       "img": "assets/breakbread.jpg",
-       "kicker": "Break Bread",
-       "artist": "Termanology & Jon Connor",
-       "line": "Album · feat. Reks, Marv Won, Kid Vishis"
-      },
-      {
-       "img": "assets/datkid.jpg",
-       "kicker": "Very Heavy Lead",
-       "artist": "Datkid",
-       "line": "Album · 18 songs · High Focus"
+       "title": "Very Heavy Lead"
       }
      ]
     },
     {
      "type": "question",
      "cat": "Your turn",
-     "question": "Who's your best<br>find of 2026?",
-     "sub": "The artist you were playing before anyone else.",
+     "question": "Your album<br>of November?",
+     "sub": "The month ends tomorrow. What got the most plays?",
      "imgs": [
+      "assets/jorja.jpg",
       "assets/molly.jpg",
-      "assets/horses.jpg",
-      "assets/breakbread.jpg",
+      "assets/stones.jpg",
+      "assets/spanish.jpg",
       "assets/datkid.jpg"
      ],
-     "ask": "Who did you hear first?"
+     "ask": "Put us on in the comments",
+     "placeholder": "My album of the month is..."
     }
    ]
   }
