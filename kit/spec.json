@@ -1,73 +1,82 @@
 {
  "posts": [
   {
-   "id": "pick",
+   "id": "week",
    "caption": "",
    "slides": [
     {
-     "type": "pick",
-     "cat": "Pick one",
-     "title": "Friday's big three.<br>Pick one.",
-     "sub": "All out Nov 27",
-     "panel_note": "1 vote each",
-     "ask": "Jorja, the Stones or Nelly?",
-     "items": [
+     "type": "ranked",
+     "cat": "This week",
+     "title": "The week<br>in music",
+     "sub": "Four things you might've missed",
+     "ask": "Which one did you catch?",
+     "rows": [
       {
-       "img": "assets/jorja.jpg",
-       "artist": "Jorja Smith",
-       "title": "What Are The Odds (The Afterparty)"
+       "img": "assets/tyla.jpg",
+       "headline": "Tyla's CHANEL won at Soul Train",
+       "line": "Fans picked the winners for the first time"
       },
       {
-       "img": "assets/stones.jpg",
-       "artist": "The Rolling Stones",
-       "title": "Foreign Tongues, Loose Lips"
+       "img": "assets/pnd.jpg",
+       "headline": "PARTYNEXTDOOR won a new award",
+       "line": "Spotify's RNB X International Artist"
       },
       {
-       "img": "assets/nelly.jpg",
-       "artist": "Nelly Furtado",
-       "title": "The Shadow Sessions: Songs From Loose"
+       "img": "assets/elmiene.jpg",
+       "headline": "Elmiene got the New Soul Honor",
+       "line": "A rising R&B voice from Oxford"
+      },
+      {
+       "img": "assets/novelist.jpg",
+       "headline": "Novelist dropped SCENES",
+       "line": "His first album since 2018"
       }
-     ]
-    },
-    {
-     "type": "pick",
-     "cat": "Pick one",
-     "title": "The underground.<br>Pick one.",
-     "sub": "Three you might have missed this week",
-     "panel_note": "1 vote each",
-     "ask": "Which one is staying in rotation?",
-     "items": [
-      {
-       "img": "assets/molly.jpg",
-       "artist": "Molly Santana",
-       "title": "Black Punk"
-      },
-      {
-       "img": "assets/spanish.jpg",
-       "artist": "Spanish Horses",
-       "title": "Small Notions"
-      },
-      {
-       "img": "assets/datkid.jpg",
-       "artist": "Datkid",
-       "title": "Very Heavy Lead"
-      }
-     ]
-    },
-    {
-     "type": "question",
-     "cat": "Your turn",
-     "question": "Your album<br>of November?",
-     "sub": "The month ends tomorrow. What got the most plays?",
-     "imgs": [
-      "assets/jorja.jpg",
-      "assets/molly.jpg",
-      "assets/stones.jpg",
-      "assets/spanish.jpg",
-      "assets/datkid.jpg"
      ],
-     "ask": "Put us on in the comments",
-     "placeholder": "My album of the month is..."
+     "top": 446
+    },
+    {
+     "type": "hero",
+     "cat": "This week",
+     "img": "assets/tyla.jpg",
+     "chip": "Tyla",
+     "kicker": "Soul Train Awards",
+     "headline": "Fans picked CHANEL",
+     "line": "Song of the Year over Bruno Mars, Justin Bieber and Tems.",
+     "ask": "Was CHANEL your pick too?"
+    },
+    {
+     "type": "hero",
+     "cat": "This week",
+     "img": "assets/pnd.jpg",
+     "chip": "PARTYNEXTDOOR",
+     "kicker": "Soul Train Awards",
+     "headline": "The first ever winner",
+     "line": "Fans voted in the Spotify app for the new RNB X International Artist award.",
+     "play": "$ome $exy $ongs 4 U · with Drake",
+     "ask": "What's your favorite PARTYNEXTDOOR song?"
+    },
+    {
+     "type": "hero",
+     "cat": "This week",
+     "img": "assets/elmiene.jpg",
+     "chip": "Elmiene",
+     "kicker": "New Soul Honor",
+     "headline": "One to know",
+     "line": "The British Sudanese singer has opened for Stevie Wonder and SZA.",
+     "play": "sounds for someone · debut album",
+     "ask": "Have you heard sounds for someone yet?"
+    },
+    {
+     "type": "number",
+     "cat": "This week",
+     "big": "25",
+     "img": "assets/novelist.jpg",
+     "imgs": [
+      "assets/novelist.jpg"
+     ],
+     "headline": "tracks on Novelist's<br>new album SCENES",
+     "sub": "His first album since 2018, with Skepta on Diamonds Dancing.",
+     "ask": "Grime fans, is SCENES on repeat?"
     }
    ]
   }
