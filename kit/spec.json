@@ -1,82 +1,96 @@
 {
  "posts": [
   {
-   "id": "week",
+   "id": "wire",
    "caption": "",
    "slides": [
     {
      "type": "ranked",
-     "cat": "This week",
-     "title": "The week<br>in music",
-     "sub": "Four things you might've missed",
-     "ask": "Which one did you catch?",
+     "cat": "The Wire",
+     "title": "Billboard's<br>2026, ranked",
+     "sub": "The year end charts just dropped",
+     "ask": "Who had your year?",
+     "numbered": false,
      "rows": [
       {
-       "img": "assets/tyla.jpg",
-       "headline": "Tyla's CHANEL won at Soul Train",
-       "line": "Fans picked the winners for the first time"
+       "img": "assets/ella.jpg",
+       "headline": "Ella Langley had the song of the year",
+       "line": "Choosin' Texas finished No. 1"
       },
       {
-       "img": "assets/pnd.jpg",
-       "headline": "PARTYNEXTDOOR won a new award",
-       "line": "Spotify's RNB X International Artist"
+       "img": "assets/mani.jpg",
+       "headline": "Olivia Dean had two of the top four",
+       "line": "Man I Need and So Easy"
       },
       {
-       "img": "assets/elmiene.jpg",
-       "headline": "Elmiene got the New Soul Honor",
-       "line": "A rising R&B voice from Oxford"
+       "img": "assets/showgirl.jpg",
+       "headline": "Taylor Swift was Top Artist again",
+       "line": "Her fifth time on top"
       },
       {
-       "img": "assets/novelist.jpg",
-       "headline": "Novelist dropped SCENES",
-       "line": "His first album since 2018"
+       "img": "assets/iceman.jpg",
+       "headline": "Drake ruled R&B and hip hop",
+       "line": "A record ninth year end crown"
       }
      ],
-     "top": 446
+     "top": 440
     },
     {
      "type": "hero",
-     "cat": "This week",
-     "img": "assets/tyla.jpg",
-     "chip": "Tyla",
-     "kicker": "Soul Train Awards",
-     "headline": "Fans picked CHANEL",
-     "line": "Song of the Year over Bruno Mars, Justin Bieber and Tems.",
-     "ask": "Was CHANEL your pick too?"
-    },
-    {
-     "type": "hero",
-     "cat": "This week",
-     "img": "assets/pnd.jpg",
-     "chip": "PARTYNEXTDOOR",
-     "kicker": "Soul Train Awards",
-     "headline": "The first ever winner",
-     "line": "Fans voted in the Spotify app for the new RNB X International Artist award.",
-     "play": "$ome $exy $ongs 4 U · with Drake",
-     "ask": "What's your favorite PARTYNEXTDOOR song?"
-    },
-    {
-     "type": "hero",
-     "cat": "This week",
-     "img": "assets/elmiene.jpg",
-     "chip": "Elmiene",
-     "kicker": "New Soul Honor",
-     "headline": "One to know",
-     "line": "The British Sudanese singer has opened for Stevie Wonder and SZA.",
-     "play": "sounds for someone · debut album",
-     "ask": "Have you heard sounds for someone yet?"
+     "cat": "The Wire",
+     "img": "assets/ella.jpg",
+     "chip": "Ella Langley",
+     "kicker": "Song of the year",
+     "headline": "Choosin' Texas",
+     "line": "Billboard's Top New Artist of 2026 also had the biggest song of the year.",
+     "ask": "When did you first hear Choosin' Texas?"
     },
     {
      "type": "number",
-     "cat": "This week",
-     "big": "25",
-     "img": "assets/novelist.jpg",
+     "cat": "The Wire",
+     "big": "2",
      "imgs": [
-      "assets/novelist.jpg"
+      "assets/mani.jpg",
+      "assets/artofloving.jpg"
      ],
-     "headline": "tracks on Novelist's<br>new album SCENES",
-     "sub": "His first album since 2018, with Skepta on Diamonds Dancing.",
-     "ask": "Grime fans, is SCENES on repeat?"
+     "headline": "Olivia Dean songs in<br>the year's top four",
+     "sub": "Man I Need at No. 2, So Easy (To Fall in Love) at No. 4. Both from The Art of Loving.",
+     "ask": "Man I Need or So Easy?",
+     "img": "assets/mani.jpg"
+    },
+    {
+     "type": "hero",
+     "cat": "The Wire",
+     "img": "assets/showgirl.jpg",
+     "chip": "Taylor Swift",
+     "kicker": "Top Artist of 2026",
+     "headline": "Five times on top",
+     "line": "Billboard's Top Artist again, after 2009, 2015, 2023 and 2024.",
+     "ask": "Which Showgirl song is your favorite?"
+    },
+    {
+     "type": "number",
+     "cat": "The Wire",
+     "big": "9",
+     "img": "assets/iceman.jpg",
+     "headline": "Times Drake topped<br>R&B and hip hop",
+     "sub": "ICEMAN was the year's top R&B and hip hop album, and Janice STFU the top song.",
+     "ask": "Best song on ICEMAN?"
+    },
+    {
+     "type": "question",
+     "cat": "Your turn",
+     "question": "Who tops<br>the charts<br>in 2027?",
+     "sub": "Name the artist you think runs next year.",
+     "imgs": [
+      "assets/ella.jpg",
+      "assets/mani.jpg",
+      "assets/showgirl.jpg",
+      "assets/iceman.jpg",
+      "assets/artofloving.jpg"
+     ],
+     "ask": "Drop your pick in the comments",
+     "placeholder": "My pick for 2027 is..."
     }
    ]
   }
