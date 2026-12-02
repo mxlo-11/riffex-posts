@@ -1,96 +1,158 @@
 {
  "posts": [
   {
-   "id": "wire",
-   "caption": "",
+   "id": "2026-12-02",
+   "caption": "One year ago this week, four very different records 🎧\n\nTM88 brought half of Atlanta onto one album, Future, T.I., 2 Chainz and Waka Flocka included. Skyzoo kept his pen sharp, Jane Remover surprise dropped a six song EP, and Melody's Echo Chamber came back with dreamy psych pop on Domino.\n\nWhich of these four did you sleep on last December?\n\nRiffex is where fans back the artists they find early. Get on the waitlist at riffex.app.\n\n#rewind #tm88 #skyzoo #janeremover #melodysechochamber",
    "slides": [
     {
-     "type": "ranked",
-     "cat": "The Wire",
-     "title": "Billboard's<br>2026, ranked",
-     "sub": "The year end charts just dropped",
-     "ask": "Who had your year?",
-     "numbered": false,
-     "rows": [
+     "type": "carousel",
+     "cat": "Rewind",
+     "title": "A year ago<br>this week",
+     "sub": "All out Dec 5, 2025",
+     "index": 0,
+     "ask": "Which Atlanta feature hits hardest?",
+     "items": [
       {
-       "img": "assets/ella.jpg",
-       "headline": "Ella Langley had the song of the year",
-       "line": "Choosin' Texas finished No. 1"
+       "img": "assets/tm88.jpg",
+       "kicker": "F.I.L.A 25 (Forever I Love Atlanta)",
+       "artist": "TM88",
+       "line": "Album · feat. Future, T.I., 2 Chainz"
       },
       {
-       "img": "assets/mani.jpg",
-       "headline": "Olivia Dean had two of the top four",
-       "line": "Man I Need and So Easy"
+       "img": "assets/skyzoo.jpg",
+       "kicker": "Views Of A Lifetime",
+       "artist": "Skyzoo",
+       "line": "Album · 9 songs"
       },
       {
-       "img": "assets/showgirl.jpg",
-       "headline": "Taylor Swift was Top Artist again",
-       "line": "Her fifth time on top"
+       "img": "assets/jane.jpg",
+       "kicker": "♡",
+       "artist": "Jane Remover",
+       "line": "Surprise EP · 6 songs"
       },
       {
-       "img": "assets/iceman.jpg",
-       "headline": "Drake ruled R&B and hip hop",
-       "line": "A record ninth year end crown"
+       "img": "assets/melody.jpg",
+       "kicker": "Unclouded",
+       "artist": "Melody's Echo Chamber",
+       "line": "Album · 12 songs"
       }
-     ],
-     "top": 440
+     ]
     },
     {
-     "type": "hero",
-     "cat": "The Wire",
-     "img": "assets/ella.jpg",
-     "chip": "Ella Langley",
-     "kicker": "Song of the year",
-     "headline": "Choosin' Texas",
-     "line": "Billboard's Top New Artist of 2026 also had the biggest song of the year.",
-     "ask": "When did you first hear Choosin' Texas?"
+     "type": "carousel",
+     "cat": "Rewind",
+     "title": "A year ago<br>this week",
+     "sub": "All out Dec 5, 2025",
+     "index": 1,
+     "ask": "How long have you been on Skyzoo?",
+     "items": [
+      {
+       "img": "assets/tm88.jpg",
+       "kicker": "F.I.L.A 25 (Forever I Love Atlanta)",
+       "artist": "TM88",
+       "line": "Album · feat. Future, T.I., 2 Chainz"
+      },
+      {
+       "img": "assets/skyzoo.jpg",
+       "kicker": "Views Of A Lifetime",
+       "artist": "Skyzoo",
+       "line": "Album · 9 songs"
+      },
+      {
+       "img": "assets/jane.jpg",
+       "kicker": "♡",
+       "artist": "Jane Remover",
+       "line": "Surprise EP · 6 songs"
+      },
+      {
+       "img": "assets/melody.jpg",
+       "kicker": "Unclouded",
+       "artist": "Melody's Echo Chamber",
+       "line": "Album · 12 songs"
+      }
+     ]
     },
     {
-     "type": "number",
-     "cat": "The Wire",
-     "big": "2",
-     "imgs": [
-      "assets/mani.jpg",
-      "assets/artofloving.jpg"
-     ],
-     "headline": "Olivia Dean songs in<br>the year's top four",
-     "sub": "Man I Need at No. 2, So Easy (To Fall in Love) at No. 4. Both from The Art of Loving.",
-     "ask": "Man I Need or So Easy?",
-     "img": "assets/mani.jpg"
+     "type": "carousel",
+     "cat": "Rewind",
+     "title": "A year ago<br>this week",
+     "sub": "All out Dec 5, 2025",
+     "index": 2,
+     "ask": "Which Jane Remover era is your favorite?",
+     "items": [
+      {
+       "img": "assets/tm88.jpg",
+       "kicker": "F.I.L.A 25 (Forever I Love Atlanta)",
+       "artist": "TM88",
+       "line": "Album · feat. Future, T.I., 2 Chainz"
+      },
+      {
+       "img": "assets/skyzoo.jpg",
+       "kicker": "Views Of A Lifetime",
+       "artist": "Skyzoo",
+       "line": "Album · 9 songs"
+      },
+      {
+       "img": "assets/jane.jpg",
+       "kicker": "♡",
+       "artist": "Jane Remover",
+       "line": "Surprise EP · 6 songs"
+      },
+      {
+       "img": "assets/melody.jpg",
+       "kicker": "Unclouded",
+       "artist": "Melody's Echo Chamber",
+       "line": "Album · 12 songs"
+      }
+     ]
     },
     {
-     "type": "hero",
-     "cat": "The Wire",
-     "img": "assets/showgirl.jpg",
-     "chip": "Taylor Swift",
-     "kicker": "Top Artist of 2026",
-     "headline": "Five times on top",
-     "line": "Billboard's Top Artist again, after 2009, 2015, 2023 and 2024.",
-     "ask": "Which Showgirl song is your favorite?"
-    },
-    {
-     "type": "number",
-     "cat": "The Wire",
-     "big": "9",
-     "img": "assets/iceman.jpg",
-     "headline": "Times Drake topped<br>R&B and hip hop",
-     "sub": "ICEMAN was the year's top R&B and hip hop album, and Janice STFU the top song.",
-     "ask": "Best song on ICEMAN?"
+     "type": "carousel",
+     "cat": "Rewind",
+     "title": "A year ago<br>this week",
+     "sub": "All out Dec 5, 2025",
+     "index": 3,
+     "ask": "Who found Melody's Echo Chamber through Unclouded?",
+     "items": [
+      {
+       "img": "assets/tm88.jpg",
+       "kicker": "F.I.L.A 25 (Forever I Love Atlanta)",
+       "artist": "TM88",
+       "line": "Album · feat. Future, T.I., 2 Chainz"
+      },
+      {
+       "img": "assets/skyzoo.jpg",
+       "kicker": "Views Of A Lifetime",
+       "artist": "Skyzoo",
+       "line": "Album · 9 songs"
+      },
+      {
+       "img": "assets/jane.jpg",
+       "kicker": "♡",
+       "artist": "Jane Remover",
+       "line": "Surprise EP · 6 songs"
+      },
+      {
+       "img": "assets/melody.jpg",
+       "kicker": "Unclouded",
+       "artist": "Melody's Echo Chamber",
+       "line": "Album · 12 songs"
+      }
+     ]
     },
     {
      "type": "question",
      "cat": "Your turn",
-     "question": "Who tops<br>the charts<br>in 2027?",
-     "sub": "Name the artist you think runs next year.",
+     "question": "Which one<br>aged best?",
+     "sub": "The one you still play a year later.",
      "imgs": [
-      "assets/ella.jpg",
-      "assets/mani.jpg",
-      "assets/showgirl.jpg",
-      "assets/iceman.jpg",
-      "assets/artofloving.jpg"
+      "assets/tm88.jpg",
+      "assets/skyzoo.jpg",
+      "assets/jane.jpg",
+      "assets/melody.jpg"
      ],
-     "ask": "Drop your pick in the comments",
-     "placeholder": "My pick for 2027 is..."
+     "ask": "Tell us in the comments",
+     "placeholder": "Still playing..."
     }
    ]
   }
