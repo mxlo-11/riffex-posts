@@ -1,158 +1,75 @@
 {
  "posts": [
   {
-   "id": "2026-12-02",
-   "caption": "One year ago this week, four very different records 🎧\n\nTM88 brought half of Atlanta onto one album, Future, T.I., 2 Chainz and Waka Flocka included. Skyzoo kept his pen sharp, Jane Remover surprise dropped a six song EP, and Melody's Echo Chamber came back with dreamy psych pop on Domino.\n\nWhich of these four did you sleep on last December?\n\nRiffex is where fans back the artists they find early. Get on the waitlist at riffex.app.\n\n#rewind #tm88 #skyzoo #janeremover #melodysechochamber",
+   "id": "2026-12-03",
+   "caption": "Spotify Wrapped 2026 is out and Bad Bunny did it again 🐰\n\nHe's the most streamed artist in the world for a record fifth year, and Drake took No. 1 in the US. While everyone compares their lists, start next year's early: Vayda just dropped Cloud 9 with Flavor.\n\nWhat's the one song you couldn't stop playing this year?\n\nFind the artists before they hit everyone's Wrapped. Try the Riffex beta, link in bio.\n\n#spotifywrapped #wrapped2026 #badbunny #drake #vayda",
    "slides": [
     {
-     "type": "carousel",
-     "cat": "Rewind",
-     "title": "A year ago<br>this week",
-     "sub": "All out Dec 5, 2025",
-     "index": 0,
-     "ask": "Which Atlanta feature hits hardest?",
-     "items": [
+     "type": "ranked",
+     "cat": "This week",
+     "title": "Wrapped<br>week",
+     "sub": "Spotify's 2026 lists landed Wednesday",
+     "ask": "Who topped your Wrapped this year?",
+     "rows": [
       {
-       "img": "assets/tm88.jpg",
-       "kicker": "F.I.L.A 25 (Forever I Love Atlanta)",
-       "artist": "TM88",
-       "line": "Album · feat. Future, T.I., 2 Chainz"
+       "img": "assets/badbunny.jpg",
+       "headline": "Bad Bunny is No. 1 again",
+       "line": "Most streamed in the world, fifth time"
       },
       {
-       "img": "assets/skyzoo.jpg",
-       "kicker": "Views Of A Lifetime",
-       "artist": "Skyzoo",
-       "line": "Album · 9 songs"
+       "img": "assets/iceman.jpg",
+       "headline": "Drake ran the US",
+       "line": "No. 1 here, No. 2 worldwide"
       },
       {
-       "img": "assets/jane.jpg",
-       "kicker": "♡",
-       "artist": "Jane Remover",
-       "line": "Surprise EP · 6 songs"
-      },
-      {
-       "img": "assets/melody.jpg",
-       "kicker": "Unclouded",
-       "artist": "Melody's Echo Chamber",
-       "line": "Album · 12 songs"
+       "img": "assets/vayda.jpg",
+       "headline": "Start your 2027 Wrapped early",
+       "line": "Vayda dropped Cloud 9 on Tuesday"
       }
      ]
     },
     {
-     "type": "carousel",
-     "cat": "Rewind",
-     "title": "A year ago<br>this week",
-     "sub": "All out Dec 5, 2025",
-     "index": 1,
-     "ask": "How long have you been on Skyzoo?",
-     "items": [
-      {
-       "img": "assets/tm88.jpg",
-       "kicker": "F.I.L.A 25 (Forever I Love Atlanta)",
-       "artist": "TM88",
-       "line": "Album · feat. Future, T.I., 2 Chainz"
-      },
-      {
-       "img": "assets/skyzoo.jpg",
-       "kicker": "Views Of A Lifetime",
-       "artist": "Skyzoo",
-       "line": "Album · 9 songs"
-      },
-      {
-       "img": "assets/jane.jpg",
-       "kicker": "♡",
-       "artist": "Jane Remover",
-       "line": "Surprise EP · 6 songs"
-      },
-      {
-       "img": "assets/melody.jpg",
-       "kicker": "Unclouded",
-       "artist": "Melody's Echo Chamber",
-       "line": "Album · 12 songs"
-      }
-     ]
+     "type": "number",
+     "cat": "This week",
+     "big": "5",
+     "img": "assets/badbunny.jpg",
+     "headline": "times Bad Bunny<br>topped the world",
+     "sub": "No one else has done it more. DeBÍ TiRAR MáS FOToS was the top album again too.",
+     "ask": "What's your most played Bad Bunny song?"
     },
     {
-     "type": "carousel",
-     "cat": "Rewind",
-     "title": "A year ago<br>this week",
-     "sub": "All out Dec 5, 2025",
-     "index": 2,
-     "ask": "Which Jane Remover era is your favorite?",
-     "items": [
-      {
-       "img": "assets/tm88.jpg",
-       "kicker": "F.I.L.A 25 (Forever I Love Atlanta)",
-       "artist": "TM88",
-       "line": "Album · feat. Future, T.I., 2 Chainz"
-      },
-      {
-       "img": "assets/skyzoo.jpg",
-       "kicker": "Views Of A Lifetime",
-       "artist": "Skyzoo",
-       "line": "Album · 9 songs"
-      },
-      {
-       "img": "assets/jane.jpg",
-       "kicker": "♡",
-       "artist": "Jane Remover",
-       "line": "Surprise EP · 6 songs"
-      },
-      {
-       "img": "assets/melody.jpg",
-       "kicker": "Unclouded",
-       "artist": "Melody's Echo Chamber",
-       "line": "Album · 12 songs"
-      }
-     ]
+     "type": "hero",
+     "cat": "This week",
+     "img": "assets/iceman.jpg",
+     "chip": "Drake",
+     "kicker": "No. 1 in the US",
+     "headline": "America's top artist",
+     "line": "Ahead of Taylor Swift and Morgan Wallen. Only Bad Bunny beat him worldwide.",
+     "ask": "Which Drake album ran your year?"
     },
     {
-     "type": "carousel",
-     "cat": "Rewind",
-     "title": "A year ago<br>this week",
-     "sub": "All out Dec 5, 2025",
-     "index": 3,
-     "ask": "Who found Melody's Echo Chamber through Unclouded?",
-     "items": [
-      {
-       "img": "assets/tm88.jpg",
-       "kicker": "F.I.L.A 25 (Forever I Love Atlanta)",
-       "artist": "TM88",
-       "line": "Album · feat. Future, T.I., 2 Chainz"
-      },
-      {
-       "img": "assets/skyzoo.jpg",
-       "kicker": "Views Of A Lifetime",
-       "artist": "Skyzoo",
-       "line": "Album · 9 songs"
-      },
-      {
-       "img": "assets/jane.jpg",
-       "kicker": "♡",
-       "artist": "Jane Remover",
-       "line": "Surprise EP · 6 songs"
-      },
-      {
-       "img": "assets/melody.jpg",
-       "kicker": "Unclouded",
-       "artist": "Melody's Echo Chamber",
-       "line": "Album · 12 songs"
-      }
-     ]
+     "type": "hero",
+     "cat": "This week",
+     "img": "assets/vayda.jpg",
+     "chip": "Vayda",
+     "kicker": "New this week",
+     "headline": "Cloud 9",
+     "line": "The Atlanta rapper, singer and producer, with Flavor on the song.",
+     "play": "Cloud 9 · out now",
+     "ask": "Who's your early pick for 2027?"
     },
     {
      "type": "question",
      "cat": "Your turn",
-     "question": "Which one<br>aged best?",
-     "sub": "The one you still play a year later.",
+     "question": "Who's No. 1<br>on your<br>Wrapped?",
+     "sub": "Drop your top artist. Bonus points if nobody's heard of them yet.",
      "imgs": [
-      "assets/tm88.jpg",
-      "assets/skyzoo.jpg",
-      "assets/jane.jpg",
-      "assets/melody.jpg"
+      "assets/badbunny.jpg",
+      "assets/iceman.jpg",
+      "assets/vayda.jpg"
      ],
-     "ask": "Tell us in the comments",
-     "placeholder": "Still playing..."
+     "placeholder": "My No. 1 was...",
+     "ask": "Tell us in the comments"
     }
    ]
   }
