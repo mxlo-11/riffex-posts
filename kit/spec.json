@@ -1,144 +1,104 @@
 {
  "posts": [
   {
-   "id": "2026-12-04",
-   "caption": "Four records out today you might miss under all the NITROUS buzz 🎛️\n\nKing Gizzard turned the Alien Metal sessions into a synth album, Laylow is back with his first album in five years, serpentwithfeet dropped a seven song EP, and Michigan's isobel put out her debut.\n\nWhich one are you starting with tonight?\n\nFinding them before everyone else is the whole point. Join the Riffex waitlist at riffex.app.\n\n#newmusicfriday #kinggizzard #laylow #serpentwithfeet #indiemusic",
+   "id": "2026-12-05",
+   "caption": "Three new songs from this week that deserve more plays 🌙\n\nfemtanyl closed out their year with THE WALL, Nine Perfect Lives (two members of Hello Mary) shared Daughter, and Ethel Cain finally put out Punish II after playing it on tour.\n\nWhich one is staying in your rotation?\n\nRiffex is where fans back the artists they find early. Try the beta, link in bio.\n\n#newmusic #femtanyl #nineperfectlives #ethelcain #underground",
    "slides": [
     {
      "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this Friday",
-     "sub": "Swipe through what just came out",
+     "cat": "Rising",
+     "title": "New this week",
+     "sub": "Three songs to catch early",
      "index": 0,
-     "ask": "Synth Gizzard or guitar Gizzard?",
+     "ask": "Who knew femtanyl before Columbia did?",
      "items": [
       {
-       "img": "assets/entropy.jpg",
-       "kicker": "Entropy",
-       "artist": "King Gizzard & The Lizard Wizard",
-       "line": "Album · 8 songs · from the Alien Metal sessions"
+       "img": "assets/thewall.jpg",
+       "kicker": "THE WALL",
+       "artist": "femtanyl",
+       "line": "Single · Toronto duo · on Columbia"
       },
       {
-       "img": "assets/intense.jpg",
-       "kicker": "INTENSE",
-       "artist": "Laylow",
-       "line": "Album · 18 songs · first since 2021"
+       "img": "assets/daughter.jpg",
+       "kicker": "Daughter",
+       "artist": "Nine Perfect Lives",
+       "line": "Single · Hello Mary duo · EP Feb 19"
       },
       {
-       "img": "assets/sentinel.jpg",
-       "kicker": "sentinel",
-       "artist": "serpentwithfeet",
-       "line": "EP · 7 songs"
-      },
-      {
-       "img": "assets/scarlet.jpg",
-       "kicker": "scarlet",
-       "artist": "isobel",
-       "line": "Debut album · 10 songs"
+       "img": "assets/punish2.jpg",
+       "kicker": "Punish II",
+       "artist": "Ethel Cain",
+       "line": "Single · 8 minutes · sequel to Punish"
       }
      ]
     },
     {
      "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this Friday",
-     "sub": "Swipe through what just came out",
+     "cat": "Rising",
+     "title": "New this week",
+     "sub": "Three songs to catch early",
      "index": 1,
-     "ask": "Was five years worth the wait?",
+     "ask": "Who's adding Daughter to a winter playlist?",
      "items": [
       {
-       "img": "assets/entropy.jpg",
-       "kicker": "Entropy",
-       "artist": "King Gizzard & The Lizard Wizard",
-       "line": "Album · 8 songs · from the Alien Metal sessions"
+       "img": "assets/thewall.jpg",
+       "kicker": "THE WALL",
+       "artist": "femtanyl",
+       "line": "Single · Toronto duo · on Columbia"
       },
       {
-       "img": "assets/intense.jpg",
-       "kicker": "INTENSE",
-       "artist": "Laylow",
-       "line": "Album · 18 songs · first since 2021"
+       "img": "assets/daughter.jpg",
+       "kicker": "Daughter",
+       "artist": "Nine Perfect Lives",
+       "line": "Single · Hello Mary duo · EP Feb 19"
       },
       {
-       "img": "assets/sentinel.jpg",
-       "kicker": "sentinel",
-       "artist": "serpentwithfeet",
-       "line": "EP · 7 songs"
-      },
-      {
-       "img": "assets/scarlet.jpg",
-       "kicker": "scarlet",
-       "artist": "isobel",
-       "line": "Debut album · 10 songs"
+       "img": "assets/punish2.jpg",
+       "kicker": "Punish II",
+       "artist": "Ethel Cain",
+       "line": "Single · 8 minutes · sequel to Punish"
       }
      ]
     },
     {
      "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this Friday",
-     "sub": "Swipe through what just came out",
+     "cat": "Rising",
+     "title": "New this week",
+     "sub": "Three songs to catch early",
      "index": 2,
-     "ask": "Who's had sentinel on repeat since September?",
+     "ask": "Got eight minutes for Ethel Cain?",
      "items": [
       {
-       "img": "assets/entropy.jpg",
-       "kicker": "Entropy",
-       "artist": "King Gizzard & The Lizard Wizard",
-       "line": "Album · 8 songs · from the Alien Metal sessions"
+       "img": "assets/thewall.jpg",
+       "kicker": "THE WALL",
+       "artist": "femtanyl",
+       "line": "Single · Toronto duo · on Columbia"
       },
       {
-       "img": "assets/intense.jpg",
-       "kicker": "INTENSE",
-       "artist": "Laylow",
-       "line": "Album · 18 songs · first since 2021"
+       "img": "assets/daughter.jpg",
+       "kicker": "Daughter",
+       "artist": "Nine Perfect Lives",
+       "line": "Single · Hello Mary duo · EP Feb 19"
       },
       {
-       "img": "assets/sentinel.jpg",
-       "kicker": "sentinel",
-       "artist": "serpentwithfeet",
-       "line": "EP · 7 songs"
-      },
-      {
-       "img": "assets/scarlet.jpg",
-       "kicker": "scarlet",
-       "artist": "isobel",
-       "line": "Debut album · 10 songs"
+       "img": "assets/punish2.jpg",
+       "kicker": "Punish II",
+       "artist": "Ethel Cain",
+       "line": "Single · 8 minutes · sequel to Punish"
       }
      ]
     },
     {
-     "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this Friday",
-     "sub": "Swipe through what just came out",
-     "index": 3,
-     "ask": "Who's hearing isobel for the first time?",
-     "items": [
-      {
-       "img": "assets/entropy.jpg",
-       "kicker": "Entropy",
-       "artist": "King Gizzard & The Lizard Wizard",
-       "line": "Album · 8 songs · from the Alien Metal sessions"
-      },
-      {
-       "img": "assets/intense.jpg",
-       "kicker": "INTENSE",
-       "artist": "Laylow",
-       "line": "Album · 18 songs · first since 2021"
-      },
-      {
-       "img": "assets/sentinel.jpg",
-       "kicker": "sentinel",
-       "artist": "serpentwithfeet",
-       "line": "EP · 7 songs"
-      },
-      {
-       "img": "assets/scarlet.jpg",
-       "kicker": "scarlet",
-       "artist": "isobel",
-       "line": "Debut album · 10 songs"
-      }
-     ]
+     "type": "question",
+     "cat": "Your turn",
+     "question": "What's your<br>find of<br>the week?",
+     "sub": "The new song you heard before your friends did.",
+     "imgs": [
+      "assets/thewall.jpg",
+      "assets/daughter.jpg",
+      "assets/punish2.jpg"
+     ],
+     "ask": "Drop it in the comments"
     }
    ]
   }
