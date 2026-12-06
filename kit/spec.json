@@ -1,104 +1,73 @@
 {
  "posts": [
   {
-   "id": "2026-12-05",
-   "caption": "Three new songs from this week that deserve more plays 🌙\n\nfemtanyl closed out their year with THE WALL, Nine Perfect Lives (two members of Hello Mary) shared Daughter, and Ethel Cain finally put out Punish II after playing it on tour.\n\nWhich one is staying in your rotation?\n\nRiffex is where fans back the artists they find early. Try the beta, link in bio.\n\n#newmusic #femtanyl #nineperfectlives #ethelcain #underground",
+   "id": "2026-12-06",
+   "caption": "Sunday vote, two picks from Friday 👇\n\nDon Toliver, King Gizzard and Laylow all dropped full albums on Dec 4. Further from the spotlight, isobel put out her debut, serpentwithfeet released a new EP and femtanyl closed their year with THE WALL.\n\nOne vote per slide, then tell us the artist you found this year.\n\nRiffex is where fans back the artists they find first and trade collectibles with other fans. Join the waitlist at riffex.app.\n\n#pickone #newmusicfriday #nitrous #indie #undergroundmusic",
    "slides": [
     {
-     "type": "carousel",
-     "cat": "Rising",
-     "title": "New this week",
-     "sub": "Three songs to catch early",
-     "index": 0,
-     "ask": "Who knew femtanyl before Columbia did?",
+     "type": "pick",
+     "cat": "Pick one",
+     "title": "Friday's big three.<br>Pick one.",
+     "sub": "All out Dec 4",
+     "panel_note": "1 vote each",
+     "ask": "Don, the Gizz or Laylow?",
      "items": [
       {
-       "img": "assets/thewall.jpg",
-       "kicker": "THE WALL",
-       "artist": "femtanyl",
-       "line": "Single · Toronto duo · on Columbia"
+       "img": "assets/nitrous.jpg",
+       "artist": "Don Toliver",
+       "title": "NITROUS"
       },
       {
-       "img": "assets/daughter.jpg",
-       "kicker": "Daughter",
-       "artist": "Nine Perfect Lives",
-       "line": "Single · Hello Mary duo · EP Feb 19"
+       "img": "assets/entropy.jpg",
+       "artist": "King Gizzard & The Lizard Wizard",
+       "title": "Entropy"
       },
       {
-       "img": "assets/punish2.jpg",
-       "kicker": "Punish II",
-       "artist": "Ethel Cain",
-       "line": "Single · 8 minutes · sequel to Punish"
+       "img": "assets/intense.jpg",
+       "artist": "Laylow",
+       "title": "INTENSE"
       }
      ]
     },
     {
-     "type": "carousel",
-     "cat": "Rising",
-     "title": "New this week",
-     "sub": "Three songs to catch early",
-     "index": 1,
-     "ask": "Who's adding Daughter to a winter playlist?",
+     "type": "pick",
+     "cat": "Pick one",
+     "title": "Under the radar.<br>Pick one.",
+     "sub": "Three you might have missed this Friday",
+     "panel_note": "1 vote each",
+     "ask": "Which one surprised you most?",
      "items": [
       {
-       "img": "assets/thewall.jpg",
-       "kicker": "THE WALL",
-       "artist": "femtanyl",
-       "line": "Single · Toronto duo · on Columbia"
+       "img": "assets/scarlet.jpg",
+       "artist": "isobel",
+       "title": "scarlet"
       },
       {
-       "img": "assets/daughter.jpg",
-       "kicker": "Daughter",
-       "artist": "Nine Perfect Lives",
-       "line": "Single · Hello Mary duo · EP Feb 19"
+       "img": "assets/sentinel.jpg",
+       "artist": "serpentwithfeet",
+       "title": "sentinel"
       },
-      {
-       "img": "assets/punish2.jpg",
-       "kicker": "Punish II",
-       "artist": "Ethel Cain",
-       "line": "Single · 8 minutes · sequel to Punish"
-      }
-     ]
-    },
-    {
-     "type": "carousel",
-     "cat": "Rising",
-     "title": "New this week",
-     "sub": "Three songs to catch early",
-     "index": 2,
-     "ask": "Got eight minutes for Ethel Cain?",
-     "items": [
       {
        "img": "assets/thewall.jpg",
-       "kicker": "THE WALL",
        "artist": "femtanyl",
-       "line": "Single · Toronto duo · on Columbia"
-      },
-      {
-       "img": "assets/daughter.jpg",
-       "kicker": "Daughter",
-       "artist": "Nine Perfect Lives",
-       "line": "Single · Hello Mary duo · EP Feb 19"
-      },
-      {
-       "img": "assets/punish2.jpg",
-       "kicker": "Punish II",
-       "artist": "Ethel Cain",
-       "line": "Single · 8 minutes · sequel to Punish"
+       "title": "THE WALL"
       }
      ]
     },
     {
      "type": "question",
      "cat": "Your turn",
-     "question": "What's your<br>find of<br>the week?",
-     "sub": "The new song you heard before your friends did.",
+     "question": "Your find<br>of the year?",
+     "sub": "The artist you found in 2026 that you can't stop playing.",
      "imgs": [
+      "assets/scarlet.jpg",
+      "assets/nitrous.jpg",
       "assets/thewall.jpg",
-      "assets/daughter.jpg",
-      "assets/punish2.jpg"
+      "assets/entropy.jpg",
+      "assets/sentinel.jpg"
      ],
-     "ask": "Drop it in the comments"
+     "ask": "Put us on in the comments",
+     "placeholder": "My find of the year is..."
     }
    ]
   }
