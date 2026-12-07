@@ -1,73 +1,54 @@
 {
  "posts": [
   {
-   "id": "2026-12-06",
-   "caption": "Sunday vote, two picks from Friday 👇\n\nDon Toliver, King Gizzard and Laylow all dropped full albums on Dec 4. Further from the spotlight, isobel put out her debut, serpentwithfeet released a new EP and femtanyl closed their year with THE WALL.\n\nOne vote per slide, then tell us the artist you found this year.\n\nRiffex is where fans back the artists they find first and trade collectibles with other fans. Join the waitlist at riffex.app.\n\n#pickone #newmusicfriday #nitrous #indie #undergroundmusic",
+   "id": "2026-12-07",
+   "caption": "Friday's lineup is a strange one, in the best way 🎮\n\nJustice put out the full GTA VI score, Panda Bear drops a live set from New York's Power Station, and comedian Whitmer Thomas has a 3 song EP he made with Jay Som. Twenty One Pilots also put out Supercycle (Live) the same day.\n\nWhich one goes on first when you wake up Friday?\n\nRiffex is where fans back the artists they find early and trade collectibles with each other. The beta is open, link in bio.\n\n#upnext #newmusic #gta6 #pandabear #indiemusic",
+   "tags": {"4": [{"handle": "whitmerthomas", "artist": "Whitmer Thomas"}], "2": [{"handle": "etjusticepourtous", "artist": "Justice"}]},
    "slides": [
     {
-     "type": "pick",
-     "cat": "Pick one",
-     "title": "Friday's big three.<br>Pick one.",
-     "sub": "All out Dec 4",
-     "panel_note": "1 vote each",
-     "ask": "Don, the Gizz or Laylow?",
-     "items": [
-      {
-       "img": "assets/nitrous.jpg",
-       "artist": "Don Toliver",
-       "title": "NITROUS"
-      },
-      {
-       "img": "assets/entropy.jpg",
-       "artist": "King Gizzard & The Lizard Wizard",
-       "title": "Entropy"
-      },
-      {
-       "img": "assets/intense.jpg",
-       "artist": "Laylow",
-       "title": "INTENSE"
-      }
+     "type": "calendar",
+     "cat": "Up next",
+     "title": "Out this<br>Friday",
+     "sub": "Three to save before Dec 11",
+     "ask": "Which one are you saving first?",
+     "rows": [
+      {"day": "Fri", "date": "11", "img": "assets/justice.jpg", "artist": "Justice", "title": "Grand Theft Auto VI: Original Score", "meta": "Score · Rockstar Games", "play": "Flower In A Hurricane · out now"},
+      {"day": "Fri", "date": "11", "img": "assets/panda.jpg", "artist": "Panda Bear", "title": "pb band live 25 at power station", "meta": "Live album · 17 songs · Domino", "play": "Take Pills (Live) · out now"},
+      {"day": "Fri", "date": "11", "img": "assets/whitmer.jpg", "artist": "Whitmer Thomas", "title": "Green Room Blues", "meta": "EP · 3 songs · Fire Talk", "play": "Green Room Blues · out now"}
      ]
     },
     {
-     "type": "pick",
-     "cat": "Pick one",
-     "title": "Under the radar.<br>Pick one.",
-     "sub": "Three you might have missed this Friday",
-     "panel_note": "1 vote each",
-     "ask": "Which one surprised you most?",
-     "items": [
-      {
-       "img": "assets/scarlet.jpg",
-       "artist": "isobel",
-       "title": "scarlet"
-      },
-      {
-       "img": "assets/sentinel.jpg",
-       "artist": "serpentwithfeet",
-       "title": "sentinel"
-      },
-      {
-       "img": "assets/thewall.jpg",
-       "artist": "femtanyl",
-       "title": "THE WALL"
-      }
-     ]
+     "type": "hero",
+     "cat": "Up next",
+     "img": "assets/justice.jpg",
+     "chip": "Justice",
+     "kicker": "This Friday",
+     "headline": "Grand Theft Auto VI:<br>Original Score",
+     "line": "Tame Impala, SZA and King Gizzard all show up on Flower In A Hurricane.",
+     "play": "Flower In A Hurricane · out now",
+     "ask": "Would you play the score outside the game?"
     },
     {
-     "type": "question",
-     "cat": "Your turn",
-     "question": "Your find<br>of the year?",
-     "sub": "The artist you found in 2026 that you can't stop playing.",
-     "imgs": [
-      "assets/scarlet.jpg",
-      "assets/nitrous.jpg",
-      "assets/thewall.jpg",
-      "assets/entropy.jpg",
-      "assets/sentinel.jpg"
-     ],
-     "ask": "Put us on in the comments",
-     "placeholder": "My find of the year is..."
+     "type": "hero",
+     "cat": "Up next",
+     "img": "assets/panda.jpg",
+     "chip": "Panda Bear",
+     "kicker": "This Friday",
+     "headline": "pb band live 25<br>at power station",
+     "line": "Recorded in New York on the Sinister Grift tour, with Person Pitch and Tomboy songs in the set.",
+     "play": "Take Pills (Live at Power Station) · out now",
+     "ask": "Person Pitch era or Tomboy era?"
+    },
+    {
+     "type": "hero",
+     "cat": "Up next",
+     "img": "assets/whitmer.jpg",
+     "chip": "Whitmer Thomas",
+     "kicker": "This Friday",
+     "headline": "Green Room Blues",
+     "line": "Comedian on HBO, songwriter on Fire Talk. Jay Som recorded this EP with him.",
+     "play": "Green Room Blues · out now",
+     "ask": "Which comedian makes the best music?"
     }
    ]
   }
