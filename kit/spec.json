@@ -1,56 +1,102 @@
 {
  "posts": [
   {
-   "id": "2026-12-07",
-   "caption": "Friday's lineup is a strange one, in the best way 🎮\n\nJustice put out the full GTA VI score, Panda Bear drops a live set from New York's Power Station, and comedian Whitmer Thomas has a 3 song EP he made with Jay Som. Twenty One Pilots also put out Supercycle (Live) the same day.\n\nWhich one goes on first when you wake up Friday?\n\nRiffex is where fans back the artists they find early and trade collectibles with each other. The beta is open, link in bio.\n\n#upnext #newmusic #gta6 #pandabear #indiemusic",
-   "tags": {"4": [{"handle": "whitmerthomas", "artist": "Whitmer Thomas"}], "2": [{"handle": "etjusticepourtous", "artist": "Justice"}]},
+   "id": "2026-12-08",
+   "caption": "Three shows from this week we keep replaying 🎶\n\nErykah Badu and The Alchemist took songs from Before The World Blows to NPR's Tiny Desk, Julien Baker popped up at Yo La Tengo's Hanukkah shows, and TV On The Radio played the final night at Music Hall of Williamsburg after 19 years. Plus smush, a Brooklyn shoegaze band with a second album coming Jan 22.\n\nWhat's the best show you caught this year?\n\nRiffex is where fans find artists early, back them directly and trade collectibles with other fans. Join the waitlist at riffex.app.\n\n#livemusic #tinydesk #yolatengo #shoegaze #newmusic",
    "slides": [
     {
-     "type": "calendar",
-     "cat": "Up next",
-     "title": "Out this<br>Friday",
-     "sub": "Three to save before Dec 11",
-     "ask": "Which one are you saving first?",
+     "type": "ranked",
+     "cat": "Live",
+     "title": "Live this week",
+     "sub": "Three nights worth talking about, plus one new find",
+     "numbered": false,
+     "ask": "Which one do you wish you saw?",
      "rows": [
-      {"day": "Fri", "date": "11", "img": "assets/justice.jpg", "artist": "Justice", "title": "Grand Theft Auto VI: Original Score", "meta": "Score · Rockstar Games", "play": "Flower In A Hurricane · out now"},
-      {"day": "Fri", "date": "11", "img": "assets/panda.jpg", "artist": "Panda Bear", "title": "pb band live 25 at power station", "meta": "Live album · 17 songs · Domino", "play": "Take Pills (Live) · out now"},
-      {"day": "Fri", "date": "11", "img": "assets/whitmer.jpg", "artist": "Whitmer Thomas", "title": "Green Room Blues", "meta": "EP · 3 songs · Fire Talk", "play": "Green Room Blues · out now"}
-     ]
+      {
+       "img": "assets/btwb.jpg",
+       "headline": "Erykah Badu & The Alchemist at Tiny Desk",
+       "line": "Five songs, out Monday"
+      },
+      {
+       "img": "assets/ylt.jpg",
+       "headline": "Julien Baker joined Yo La Tengo",
+       "line": "Hanukkah shows, Bowery Ballroom"
+      },
+      {
+       "img": "assets/cookie.jpg",
+       "headline": "TV On The Radio played the last night",
+       "line": "Music Hall of Williamsburg, after 19 years"
+      },
+      {
+       "img": "assets/dove.jpg",
+       "headline": "New find: smush",
+       "line": "Brooklyn shoegaze"
+      }
+     ],
+     "top": 400
+    },
+    {
+     "type": "live",
+     "cat": "Live",
+     "imgs": [
+      "assets/btwb.jpg",
+      "assets/mamasgun.jpg"
+     ],
+     "chip": "NPR Tiny Desk",
+     "kicker": "Out Monday",
+     "headline": "Erykah Badu &<br>The Alchemist",
+     "ask": "Did Didn't Cha Know give you chills?"
+    },
+    {
+     "type": "live",
+     "cat": "Live",
+     "imgs": [
+      "assets/ylt.jpg",
+      "assets/twotn.jpg"
+     ],
+     "chip": "Bowery Ballroom",
+     "kicker": "Hanukkah shows",
+     "headline": "Julien Baker<br>joined Yo La Tengo",
+     "ask": "Who would you want them to bring out?"
+    },
+    {
+     "type": "live",
+     "cat": "Live",
+     "imgs": [
+      "assets/cookie.jpg",
+      "assets/dearsci.jpg"
+     ],
+     "chip": "Music Hall of Williamsburg",
+     "kicker": "After 19 years",
+     "headline": "TV On The Radio<br>played the last night",
+     "ask": "Best show you ever saw there?"
     },
     {
      "type": "hero",
-     "cat": "Up next",
-     "img": "assets/justice.jpg",
-     "chip": "Justice",
-     "kicker": "This Friday",
-     "headline": "Grand Theft Auto VI:<br>Original Score",
-     "line": "Tame Impala, SZA and King Gizzard all show up on Flower In A Hurricane.",
-     "play": "Flower In A Hurricane · out now",
-     "ask": "Would you play the score outside the game?"
-    },
-    {
-     "type": "hero",
-     "cat": "Up next",
-     "img": "assets/panda.jpg",
-     "chip": "Panda Bear",
-     "kicker": "This Friday",
-     "headline": "pb band live 25<br>at power station",
-     "line": "Recorded in New York on the Sinister Grift tour, with Person Pitch and Tomboy songs in the set.",
-     "play": "Take Pills (Live at Power Station) · out now",
-     "ask": "Person Pitch era or Tomboy era?"
-    },
-    {
-     "type": "hero",
-     "cat": "Up next",
-     "img": "assets/whitmer.jpg",
-     "chip": "Whitmer Thomas",
-     "kicker": "This Friday",
-     "headline": "Green Room Blues",
-     "line": "Comedian on HBO, songwriter on Fire Talk. Jay Som recorded this EP with him.",
-     "play": "Green Room Blues · out now",
-     "ask": "Which comedian makes the best music?"
+     "cat": "Rising",
+     "img": "assets/dove.jpg",
+     "chip": "smush",
+     "kicker": "Album Jan 22",
+     "headline": "i'll always wish,,",
+     "line": "Dreamy shoegaze from Brooklyn, by way of Vancouver.",
+     "play": "mourning dove · out now",
+     "ask": "Would you play this on a cold night?"
     }
-   ]
+   ],
+   "tags": {
+    "2": [
+     {
+      "handle": "erykahbadu",
+      "artist": "Erykah Badu"
+     }
+    ],
+    "3": [
+     {
+      "handle": "julienrbaker",
+      "artist": "Julien Baker"
+     }
+    ]
+   }
   }
  ]
 }
