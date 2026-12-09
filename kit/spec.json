@@ -1,102 +1,180 @@
 {
  "posts": [
   {
-   "id": "2026-12-08",
-   "caption": "Three shows from this week we keep replaying 🎶\n\nErykah Badu and The Alchemist took songs from Before The World Blows to NPR's Tiny Desk, Julien Baker popped up at Yo La Tengo's Hanukkah shows, and TV On The Radio played the final night at Music Hall of Williamsburg after 19 years. Plus smush, a Brooklyn shoegaze band with a second album coming Jan 22.\n\nWhat's the best show you caught this year?\n\nRiffex is where fans find artists early, back them directly and trade collectibles with other fans. Join the waitlist at riffex.app.\n\n#livemusic #tinydesk #yolatengo #shoegaze #newmusic",
-   "slides": [
-    {
-     "type": "ranked",
-     "cat": "Live",
-     "title": "Live this week",
-     "sub": "Three nights worth talking about, plus one new find",
-     "numbered": false,
-     "ask": "Which one do you wish you saw?",
-     "rows": [
-      {
-       "img": "assets/btwb.jpg",
-       "headline": "Erykah Badu & The Alchemist at Tiny Desk",
-       "line": "Five songs, out Monday"
-      },
-      {
-       "img": "assets/ylt.jpg",
-       "headline": "Julien Baker joined Yo La Tengo",
-       "line": "Hanukkah shows, Bowery Ballroom"
-      },
-      {
-       "img": "assets/cookie.jpg",
-       "headline": "TV On The Radio played the last night",
-       "line": "Music Hall of Williamsburg, after 19 years"
-      },
-      {
-       "img": "assets/dove.jpg",
-       "headline": "New find: smush",
-       "line": "Brooklyn shoegaze"
-      }
-     ],
-     "top": 400
-    },
-    {
-     "type": "live",
-     "cat": "Live",
-     "imgs": [
-      "assets/btwb.jpg",
-      "assets/mamasgun.jpg"
-     ],
-     "chip": "NPR Tiny Desk",
-     "kicker": "Out Monday",
-     "headline": "Erykah Badu &<br>The Alchemist",
-     "ask": "Did Didn't Cha Know give you chills?"
-    },
-    {
-     "type": "live",
-     "cat": "Live",
-     "imgs": [
-      "assets/ylt.jpg",
-      "assets/twotn.jpg"
-     ],
-     "chip": "Bowery Ballroom",
-     "kicker": "Hanukkah shows",
-     "headline": "Julien Baker<br>joined Yo La Tengo",
-     "ask": "Who would you want them to bring out?"
-    },
-    {
-     "type": "live",
-     "cat": "Live",
-     "imgs": [
-      "assets/cookie.jpg",
-      "assets/dearsci.jpg"
-     ],
-     "chip": "Music Hall of Williamsburg",
-     "kicker": "After 19 years",
-     "headline": "TV On The Radio<br>played the last night",
-     "ask": "Best show you ever saw there?"
-    },
-    {
-     "type": "hero",
-     "cat": "Rising",
-     "img": "assets/dove.jpg",
-     "chip": "smush",
-     "kicker": "Album Jan 22",
-     "headline": "i'll always wish,,",
-     "line": "Dreamy shoegaze from Brooklyn, by way of Vancouver.",
-     "play": "mourning dove · out now",
-     "ask": "Would you play this on a cold night?"
-    }
-   ],
+   "id": "2026-12-09",
+   "caption": "Dec 12, 2025 was a stacked Friday 🎧\n\n21 Savage dropped What Happened To The Streets? with Drake, Latto and Lil Baby on it, and Nas and DJ Premier finally put out Light-Years, the joint album fans waited years for. Conway the Machine came back with 18 songs, and This Is Lorelei, the solo project of Nate Amos from Water From Your Eyes, put out Holo Boy.\n\nWhich one aged best for you?\n\nRiffex is where fans back artists directly and trade collectibles with other fans. Try the beta, link in bio.\n\n#rewind #21savage #nas #conwaythemachine #thisislorelei",
    "tags": {
+    "1": [
+     {
+      "handle": "21savage",
+      "artist": "21 Savage"
+     }
+    ],
     "2": [
      {
-      "handle": "erykahbadu",
-      "artist": "Erykah Badu"
+      "handle": "nas",
+      "artist": "Nas"
      }
     ],
     "3": [
      {
-      "handle": "julienrbaker",
-      "artist": "Julien Baker"
+      "handle": "whoisconway",
+      "artist": "Conway The Machine"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "type": "carousel",
+     "cat": "Rewind",
+     "title": "A year ago<br>this week",
+     "sub": "All out Dec 12, 2025",
+     "index": 0,
+     "ask": "Which feature are you running back?",
+     "items": [
+      {
+       "img": "assets/savage.jpg",
+       "kicker": "WHAT HAPPENED TO THE STREETS?",
+       "artist": "21 Savage",
+       "line": "Album · feat. Drake, Latto, Lil Baby"
+      },
+      {
+       "img": "assets/nas.jpg",
+       "kicker": "Light-Years",
+       "artist": "Nas & DJ Premier",
+       "line": "Joint album · 15 songs · feat. AZ"
+      },
+      {
+       "img": "assets/conway.jpg",
+       "kicker": "You Can't Kill God With Bullets",
+       "artist": "Conway the Machine",
+       "line": "Album · feat. Roc Marciano, G Herbo"
+      },
+      {
+       "img": "assets/lorelei.jpg",
+       "kicker": "Holo Boy",
+       "artist": "This Is Lorelei",
+       "line": "Album · 10 songs"
+      }
+     ]
+    },
+    {
+     "type": "carousel",
+     "cat": "Rewind",
+     "title": "A year ago<br>this week",
+     "sub": "All out Dec 12, 2025",
+     "index": 1,
+     "ask": "Was it worth the long wait?",
+     "items": [
+      {
+       "img": "assets/savage.jpg",
+       "kicker": "WHAT HAPPENED TO THE STREETS?",
+       "artist": "21 Savage",
+       "line": "Album · feat. Drake, Latto, Lil Baby"
+      },
+      {
+       "img": "assets/nas.jpg",
+       "kicker": "Light-Years",
+       "artist": "Nas & DJ Premier",
+       "line": "Joint album · 15 songs · feat. AZ"
+      },
+      {
+       "img": "assets/conway.jpg",
+       "kicker": "You Can't Kill God With Bullets",
+       "artist": "Conway the Machine",
+       "line": "Album · feat. Roc Marciano, G Herbo"
+      },
+      {
+       "img": "assets/lorelei.jpg",
+       "kicker": "Holo Boy",
+       "artist": "This Is Lorelei",
+       "line": "Album · 10 songs"
+      }
+     ]
+    },
+    {
+     "type": "carousel",
+     "cat": "Rewind",
+     "title": "A year ago<br>this week",
+     "sub": "All out Dec 12, 2025",
+     "index": 2,
+     "ask": "What's your Conway pick from this one?",
+     "items": [
+      {
+       "img": "assets/savage.jpg",
+       "kicker": "WHAT HAPPENED TO THE STREETS?",
+       "artist": "21 Savage",
+       "line": "Album · feat. Drake, Latto, Lil Baby"
+      },
+      {
+       "img": "assets/nas.jpg",
+       "kicker": "Light-Years",
+       "artist": "Nas & DJ Premier",
+       "line": "Joint album · 15 songs · feat. AZ"
+      },
+      {
+       "img": "assets/conway.jpg",
+       "kicker": "You Can't Kill God With Bullets",
+       "artist": "Conway the Machine",
+       "line": "Album · feat. Roc Marciano, G Herbo"
+      },
+      {
+       "img": "assets/lorelei.jpg",
+       "kicker": "Holo Boy",
+       "artist": "This Is Lorelei",
+       "line": "Album · 10 songs"
+      }
+     ]
+    },
+    {
+     "type": "carousel",
+     "cat": "Rewind",
+     "title": "A year ago<br>this week",
+     "sub": "All out Dec 12, 2025",
+     "index": 3,
+     "ask": "Water From Your Eyes fans, heard this one?",
+     "items": [
+      {
+       "img": "assets/savage.jpg",
+       "kicker": "WHAT HAPPENED TO THE STREETS?",
+       "artist": "21 Savage",
+       "line": "Album · feat. Drake, Latto, Lil Baby"
+      },
+      {
+       "img": "assets/nas.jpg",
+       "kicker": "Light-Years",
+       "artist": "Nas & DJ Premier",
+       "line": "Joint album · 15 songs · feat. AZ"
+      },
+      {
+       "img": "assets/conway.jpg",
+       "kicker": "You Can't Kill God With Bullets",
+       "artist": "Conway the Machine",
+       "line": "Album · feat. Roc Marciano, G Herbo"
+      },
+      {
+       "img": "assets/lorelei.jpg",
+       "kicker": "Holo Boy",
+       "artist": "This Is Lorelei",
+       "line": "Album · 10 songs"
+      }
+     ]
+    },
+    {
+     "type": "question",
+     "cat": "Your turn",
+     "question": "Which album<br>from last year<br>never left?",
+     "sub": "The one still in your rotation twelve months later.",
+     "imgs": [
+      "assets/lorelei.jpg",
+      "assets/savage.jpg",
+      "assets/nas.jpg",
+      "assets/conway.jpg"
+     ],
+     "placeholder": "Still playing...",
+     "ask": "Name it in the comments"
+    }
+   ]
   }
  ]
 }
