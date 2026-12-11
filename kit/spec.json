@@ -1,66 +1,172 @@
 {
  "posts": [
   {
-   "id": "2026-12-10",
-   "caption": "Three things from this week you shouldn't skip 🎧\n\nPhoebe Bridgers took Kill Me to Jimmy Kimmel Live with Punch Brothers, OsamaSon dropped Too Fast 4 You! for the Sonic the Hedgehog 4 soundtrack, and Racing Mount Pleasant announced their new album The New Contender for Feb 12.\n\nWhich one are you running back first?\n\nRiffex is where fans back the artists they find early and trade collectibles with other fans. Join the waitlist at riffex.app.\n\n#newmusic #phoebebridgers #osamason #racingmountpleasant #musicnews",
+   "id": "2026-12-11",
+   "caption": "Four new records for your Friday 🎧\n\nKid Cudi made a dance album under his RAGER name, Larry June teamed up with producer Jake One, and two rappers worth catching early dropped too: Surf Gang's xaviersobased and North Carolina's sosocamo.\n\nWhat else came out today that we missed?\n\nRiffex is where fans back the artists they find early and trade collectibles with other fans. Try the beta, link in bio.\n\n#newmusicfriday #kidcudi #larryjune #xaviersobased #sosocamo",
    "tags": {
-    "2": [{"handle": "_fake_nudes_", "artist": "Phoebe Bridgers"}],
-    "3": [{"handle": "osamason", "artist": "OsamaSon"}]
+    "1": [
+     {
+      "handle": "kidcudi",
+      "artist": "Kid Cudi"
+     }
+    ],
+    "2": [
+     {
+      "handle": "xaviersobased",
+      "artist": "xaviersobased"
+     }
+    ]
    },
    "slides": [
     {
-     "type": "ranked",
-     "cat": "This week",
-     "title": "The week<br>in music",
-     "sub": "Three things worth catching up on",
-     "ask": "What else did you catch this week?",
-     "bg": "assets/toofast.jpg",
-     "rows": [
-      {"img": "assets/lostweekend.jpg", "headline": "Phoebe Bridgers went bluegrass on Kimmel", "line": "Kill Me with Punch Brothers"},
-      {"img": "assets/toofast.jpg", "headline": "OsamaSon made a song for Sonic 4", "line": "Too Fast 4 You! · out now"},
-      {"img": "assets/newcontender.jpg", "headline": "Racing Mount Pleasant have a new album", "line": "The New Contender · Feb 12"}
+     "type": "carousel",
+     "cat": "The Drop",
+     "title": "New this Friday",
+     "sub": "Swipe through what just came out",
+     "index": 0,
+     "ask": "Ready for dance floor Cudi?",
+     "items": [
+      {
+       "img": "assets/visions.jpg",
+       "kicker": "VISIONS IN THE NIGHT",
+       "artist": "Kid Cudi",
+       "line": "Dance album · 14 songs · as RAGER"
+      },
+      {
+       "img": "assets/mocontrol.jpg",
+       "kicker": "Mo Control aka Moken Trol",
+       "artist": "xaviersobased",
+       "line": "Album · 7 songs · Surf Gang"
+      },
+      {
+       "img": "assets/morningwalk.jpg",
+       "kicker": "A Morning Walk",
+       "artist": "Larry June",
+       "line": "Album · 8 songs · with Jake One"
+      },
+      {
+       "img": "assets/apex.jpg",
+       "kicker": "apex",
+       "artist": "sosocamo",
+       "line": "Album · 7 songs · North Carolina"
+      }
      ]
     },
     {
-     "type": "hero",
-     "cat": "This week",
-     "img": "assets/lostweekend.jpg",
-     "chip": "Phoebe Bridgers",
-     "kicker": "On Kimmel",
-     "headline": "Kill Me,<br>bluegrass style",
-     "line": "Punch Brothers backed her on the Lost Weekend standout.",
-     "play": "Kill Me · out now",
-     "ask": "Studio version or this one?"
+     "type": "carousel",
+     "cat": "The Drop",
+     "title": "New this Friday",
+     "sub": "Swipe through what just came out",
+     "index": 1,
+     "ask": "First time hearing xaviersobased?",
+     "items": [
+      {
+       "img": "assets/visions.jpg",
+       "kicker": "VISIONS IN THE NIGHT",
+       "artist": "Kid Cudi",
+       "line": "Dance album · 14 songs · as RAGER"
+      },
+      {
+       "img": "assets/mocontrol.jpg",
+       "kicker": "Mo Control aka Moken Trol",
+       "artist": "xaviersobased",
+       "line": "Album · 7 songs · Surf Gang"
+      },
+      {
+       "img": "assets/morningwalk.jpg",
+       "kicker": "A Morning Walk",
+       "artist": "Larry June",
+       "line": "Album · 8 songs · with Jake One"
+      },
+      {
+       "img": "assets/apex.jpg",
+       "kicker": "apex",
+       "artist": "sosocamo",
+       "line": "Album · 7 songs · North Carolina"
+      }
+     ]
     },
     {
-     "type": "hero",
-     "cat": "This week",
-     "img": "assets/toofast.jpg",
-     "chip": "OsamaSon",
-     "kicker": "Sonic 4 soundtrack",
-     "headline": "Too Fast 4 You!",
-     "line": "Rage rap, meet Sonic. The movie hits theaters March 19.",
-     "ask": "Did OsamaSon nail the assignment?"
+     "type": "carousel",
+     "cat": "The Drop",
+     "title": "New this Friday",
+     "sub": "Swipe through what just came out",
+     "index": 2,
+     "ask": "Morning walk or late night drive?",
+     "items": [
+      {
+       "img": "assets/visions.jpg",
+       "kicker": "VISIONS IN THE NIGHT",
+       "artist": "Kid Cudi",
+       "line": "Dance album · 14 songs · as RAGER"
+      },
+      {
+       "img": "assets/mocontrol.jpg",
+       "kicker": "Mo Control aka Moken Trol",
+       "artist": "xaviersobased",
+       "line": "Album · 7 songs · Surf Gang"
+      },
+      {
+       "img": "assets/morningwalk.jpg",
+       "kicker": "A Morning Walk",
+       "artist": "Larry June",
+       "line": "Album · 8 songs · with Jake One"
+      },
+      {
+       "img": "assets/apex.jpg",
+       "kicker": "apex",
+       "artist": "sosocamo",
+       "line": "Album · 7 songs · North Carolina"
+      }
+     ]
     },
     {
-     "type": "hero",
-     "cat": "This week",
-     "img": "assets/newcontender.jpg",
-     "chip": "Racing Mount Pleasant",
-     "kicker": "Out Feb 12",
-     "headline": "The New Contender",
-     "line": "The seven piece Michigan band is back with 10 songs and a tour starting in April.",
-     "play": "Swimmers · out now",
-     "ask": "Who's catching them on tour?"
+     "type": "carousel",
+     "cat": "The Drop",
+     "title": "New this Friday",
+     "sub": "Swipe through what just came out",
+     "index": 3,
+     "ask": "Who's had sosocamo on repeat?",
+     "items": [
+      {
+       "img": "assets/visions.jpg",
+       "kicker": "VISIONS IN THE NIGHT",
+       "artist": "Kid Cudi",
+       "line": "Dance album · 14 songs · as RAGER"
+      },
+      {
+       "img": "assets/mocontrol.jpg",
+       "kicker": "Mo Control aka Moken Trol",
+       "artist": "xaviersobased",
+       "line": "Album · 7 songs · Surf Gang"
+      },
+      {
+       "img": "assets/morningwalk.jpg",
+       "kicker": "A Morning Walk",
+       "artist": "Larry June",
+       "line": "Album · 8 songs · with Jake One"
+      },
+      {
+       "img": "assets/apex.jpg",
+       "kicker": "apex",
+       "artist": "sosocamo",
+       "line": "Album · 7 songs · North Carolina"
+      }
+     ]
     },
     {
      "type": "question",
      "cat": "Your turn",
-     "question": "What's on<br>repeat this<br>week?",
-     "sub": "One song. Drop it below.",
-     "imgs": ["assets/lostweekend.jpg", "assets/toofast.jpg", "assets/newcontender.jpg", "assets/swimmers.jpg"],
-     "placeholder": "This week it's...",
-     "ask": "Name it in the comments"
+     "question": "Which one<br>wins your<br>weekend?",
+     "sub": "Four new records. Pick one.",
+     "imgs": [
+      "assets/visions.jpg",
+      "assets/mocontrol.jpg",
+      "assets/morningwalk.jpg",
+      "assets/apex.jpg"
+     ],
+     "placeholder": "I'm starting with...",
+     "ask": "Which cover pulled you in?"
     }
    ]
   }
