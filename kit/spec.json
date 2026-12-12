@@ -1,172 +1,319 @@
 {
  "posts": [
   {
-   "id": "2026-12-11",
-   "caption": "Four new records for your Friday 🎧\n\nKid Cudi made a dance album under his RAGER name, Larry June teamed up with producer Jake One, and two rappers worth catching early dropped too: Surf Gang's xaviersobased and North Carolina's sosocamo.\n\nWhat else came out today that we missed?\n\nRiffex is where fans back the artists they find early and trade collectibles with other fans. Try the beta, link in bio.\n\n#newmusicfriday #kidcudi #larryjune #xaviersobased #sosocamo",
+   "id": "2026-12-12",
+   "caption": "Six new songs to catch before everyone else does 🔊\n\nMIKE, Ray Vaughn, Eem Triplin and Atlanta producer MexikoDro all dropped this week, plus Stove God Cooks with Pusha T ahead of his album All This For Me? on Feb 19, and producer BNYX with Jack Harlow.\n\nWhich one is staying in your rotation?\n\nFind artists early on Riffex: back the ones you believe in and trade collectibles with other fans. Join the waitlist at riffex.app.\n\n#newmusic #undergroundhiphop #risingartists #hiphop #rap",
    "tags": {
-    "1": [
+    "3": [
      {
-      "handle": "kidcudi",
-      "artist": "Kid Cudi"
+      "handle": "mikelikesrap",
+      "artist": "MIKE"
      }
     ],
-    "2": [
+    "4": [
      {
-      "handle": "xaviersobased",
-      "artist": "xaviersobased"
+      "handle": "ray.vaughn",
+      "artist": "Ray Vaughn"
+     }
+    ],
+    "6": [
+     {
+      "handle": "jackharlow",
+      "artist": "Jack Harlow"
      }
     ]
    },
    "slides": [
     {
      "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this Friday",
-     "sub": "Swipe through what just came out",
+     "cat": "Rising",
+     "title": "Catch them early",
+     "sub": "New songs from the underground this week",
      "index": 0,
-     "ask": "Ready for dance floor Cudi?",
+     "ask": "Who should Eem Triplin team up with next?",
      "items": [
       {
-       "img": "assets/visions.jpg",
-       "kicker": "VISIONS IN THE NIGHT",
-       "artist": "Kid Cudi",
-       "line": "Dance album · 14 songs · as RAGER"
+       "img": "assets/eem.jpg",
+       "kicker": "WHAT YA NAME IS?",
+       "artist": "Eem Triplin",
+       "line": "Single · with Smino · RCA"
       },
       {
-       "img": "assets/mocontrol.jpg",
-       "kicker": "Mo Control aka Moken Trol",
-       "artist": "xaviersobased",
-       "line": "Album · 7 songs · Surf Gang"
+       "img": "assets/mexiko.jpg",
+       "kicker": "STAR",
+       "artist": "MexikoDro",
+       "line": "Single · Atlanta producer"
       },
       {
-       "img": "assets/morningwalk.jpg",
-       "kicker": "A Morning Walk",
-       "artist": "Larry June",
-       "line": "Album · 8 songs · with Jake One"
+       "img": "assets/mike.jpg",
+       "kicker": "Mt. Misery",
+       "artist": "MIKE",
+       "line": "Single · on 10k"
       },
       {
-       "img": "assets/apex.jpg",
-       "kicker": "apex",
-       "artist": "sosocamo",
-       "line": "Album · 7 songs · North Carolina"
+       "img": "assets/ray.jpg",
+       "kicker": "Who Are You",
+       "artist": "Ray Vaughn",
+       "line": "Single · Long Beach · TDE"
+      },
+      {
+       "img": "assets/stove.jpg",
+       "kicker": "Stained Ceilings (Part 2)",
+       "artist": "Stove God Cooks",
+       "line": "Single · with Pusha T and Swizz Beatz"
+      },
+      {
+       "img": "assets/bnyx.jpg",
+       "kicker": "Motion",
+       "artist": "BNYX",
+       "line": "Single · with Jack Harlow"
       }
      ]
     },
     {
      "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this Friday",
-     "sub": "Swipe through what just came out",
+     "cat": "Rising",
+     "title": "Catch them early",
+     "sub": "New songs from the underground this week",
      "index": 1,
-     "ask": "First time hearing xaviersobased?",
+     "ask": "Knew MexikoDro from the beats first?",
      "items": [
       {
-       "img": "assets/visions.jpg",
-       "kicker": "VISIONS IN THE NIGHT",
-       "artist": "Kid Cudi",
-       "line": "Dance album · 14 songs · as RAGER"
+       "img": "assets/eem.jpg",
+       "kicker": "WHAT YA NAME IS?",
+       "artist": "Eem Triplin",
+       "line": "Single · with Smino · RCA"
       },
       {
-       "img": "assets/mocontrol.jpg",
-       "kicker": "Mo Control aka Moken Trol",
-       "artist": "xaviersobased",
-       "line": "Album · 7 songs · Surf Gang"
+       "img": "assets/mexiko.jpg",
+       "kicker": "STAR",
+       "artist": "MexikoDro",
+       "line": "Single · Atlanta producer"
       },
       {
-       "img": "assets/morningwalk.jpg",
-       "kicker": "A Morning Walk",
-       "artist": "Larry June",
-       "line": "Album · 8 songs · with Jake One"
+       "img": "assets/mike.jpg",
+       "kicker": "Mt. Misery",
+       "artist": "MIKE",
+       "line": "Single · on 10k"
       },
       {
-       "img": "assets/apex.jpg",
-       "kicker": "apex",
-       "artist": "sosocamo",
-       "line": "Album · 7 songs · North Carolina"
+       "img": "assets/ray.jpg",
+       "kicker": "Who Are You",
+       "artist": "Ray Vaughn",
+       "line": "Single · Long Beach · TDE"
+      },
+      {
+       "img": "assets/stove.jpg",
+       "kicker": "Stained Ceilings (Part 2)",
+       "artist": "Stove God Cooks",
+       "line": "Single · with Pusha T and Swizz Beatz"
+      },
+      {
+       "img": "assets/bnyx.jpg",
+       "kicker": "Motion",
+       "artist": "BNYX",
+       "line": "Single · with Jack Harlow"
       }
      ]
     },
     {
      "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this Friday",
-     "sub": "Swipe through what just came out",
+     "cat": "Rising",
+     "title": "Catch them early",
+     "sub": "New songs from the underground this week",
      "index": 2,
-     "ask": "Morning walk or late night drive?",
+     "ask": "What's your favorite MIKE record?",
      "items": [
       {
-       "img": "assets/visions.jpg",
-       "kicker": "VISIONS IN THE NIGHT",
-       "artist": "Kid Cudi",
-       "line": "Dance album · 14 songs · as RAGER"
+       "img": "assets/eem.jpg",
+       "kicker": "WHAT YA NAME IS?",
+       "artist": "Eem Triplin",
+       "line": "Single · with Smino · RCA"
       },
       {
-       "img": "assets/mocontrol.jpg",
-       "kicker": "Mo Control aka Moken Trol",
-       "artist": "xaviersobased",
-       "line": "Album · 7 songs · Surf Gang"
+       "img": "assets/mexiko.jpg",
+       "kicker": "STAR",
+       "artist": "MexikoDro",
+       "line": "Single · Atlanta producer"
       },
       {
-       "img": "assets/morningwalk.jpg",
-       "kicker": "A Morning Walk",
-       "artist": "Larry June",
-       "line": "Album · 8 songs · with Jake One"
+       "img": "assets/mike.jpg",
+       "kicker": "Mt. Misery",
+       "artist": "MIKE",
+       "line": "Single · on 10k"
       },
       {
-       "img": "assets/apex.jpg",
-       "kicker": "apex",
-       "artist": "sosocamo",
-       "line": "Album · 7 songs · North Carolina"
+       "img": "assets/ray.jpg",
+       "kicker": "Who Are You",
+       "artist": "Ray Vaughn",
+       "line": "Single · Long Beach · TDE"
+      },
+      {
+       "img": "assets/stove.jpg",
+       "kicker": "Stained Ceilings (Part 2)",
+       "artist": "Stove God Cooks",
+       "line": "Single · with Pusha T and Swizz Beatz"
+      },
+      {
+       "img": "assets/bnyx.jpg",
+       "kicker": "Motion",
+       "artist": "BNYX",
+       "line": "Single · with Jack Harlow"
       }
      ]
     },
     {
      "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this Friday",
-     "sub": "Swipe through what just came out",
+     "cat": "Rising",
+     "title": "Catch them early",
+     "sub": "New songs from the underground this week",
      "index": 3,
-     "ask": "Who's had sosocamo on repeat?",
+     "ask": "Is Ray Vaughn TDE's next big name?",
      "items": [
       {
-       "img": "assets/visions.jpg",
-       "kicker": "VISIONS IN THE NIGHT",
-       "artist": "Kid Cudi",
-       "line": "Dance album · 14 songs · as RAGER"
+       "img": "assets/eem.jpg",
+       "kicker": "WHAT YA NAME IS?",
+       "artist": "Eem Triplin",
+       "line": "Single · with Smino · RCA"
       },
       {
-       "img": "assets/mocontrol.jpg",
-       "kicker": "Mo Control aka Moken Trol",
-       "artist": "xaviersobased",
-       "line": "Album · 7 songs · Surf Gang"
+       "img": "assets/mexiko.jpg",
+       "kicker": "STAR",
+       "artist": "MexikoDro",
+       "line": "Single · Atlanta producer"
       },
       {
-       "img": "assets/morningwalk.jpg",
-       "kicker": "A Morning Walk",
-       "artist": "Larry June",
-       "line": "Album · 8 songs · with Jake One"
+       "img": "assets/mike.jpg",
+       "kicker": "Mt. Misery",
+       "artist": "MIKE",
+       "line": "Single · on 10k"
       },
       {
-       "img": "assets/apex.jpg",
-       "kicker": "apex",
-       "artist": "sosocamo",
-       "line": "Album · 7 songs · North Carolina"
+       "img": "assets/ray.jpg",
+       "kicker": "Who Are You",
+       "artist": "Ray Vaughn",
+       "line": "Single · Long Beach · TDE"
+      },
+      {
+       "img": "assets/stove.jpg",
+       "kicker": "Stained Ceilings (Part 2)",
+       "artist": "Stove God Cooks",
+       "line": "Single · with Pusha T and Swizz Beatz"
+      },
+      {
+       "img": "assets/bnyx.jpg",
+       "kicker": "Motion",
+       "artist": "BNYX",
+       "line": "Single · with Jack Harlow"
+      }
+     ]
+    },
+    {
+     "type": "carousel",
+     "cat": "Rising",
+     "title": "Catch them early",
+     "sub": "New songs from the underground this week",
+     "index": 4,
+     "ask": "Who had the better verse, Push or Stove?",
+     "items": [
+      {
+       "img": "assets/eem.jpg",
+       "kicker": "WHAT YA NAME IS?",
+       "artist": "Eem Triplin",
+       "line": "Single · with Smino · RCA"
+      },
+      {
+       "img": "assets/mexiko.jpg",
+       "kicker": "STAR",
+       "artist": "MexikoDro",
+       "line": "Single · Atlanta producer"
+      },
+      {
+       "img": "assets/mike.jpg",
+       "kicker": "Mt. Misery",
+       "artist": "MIKE",
+       "line": "Single · on 10k"
+      },
+      {
+       "img": "assets/ray.jpg",
+       "kicker": "Who Are You",
+       "artist": "Ray Vaughn",
+       "line": "Single · Long Beach · TDE"
+      },
+      {
+       "img": "assets/stove.jpg",
+       "kicker": "Stained Ceilings (Part 2)",
+       "artist": "Stove God Cooks",
+       "line": "Single · with Pusha T and Swizz Beatz"
+      },
+      {
+       "img": "assets/bnyx.jpg",
+       "kicker": "Motion",
+       "artist": "BNYX",
+       "line": "Single · with Jack Harlow"
+      }
+     ]
+    },
+    {
+     "type": "carousel",
+     "cat": "Rising",
+     "title": "Catch them early",
+     "sub": "New songs from the underground this week",
+     "index": 5,
+     "ask": "Would Motion get played at your party?",
+     "items": [
+      {
+       "img": "assets/eem.jpg",
+       "kicker": "WHAT YA NAME IS?",
+       "artist": "Eem Triplin",
+       "line": "Single · with Smino · RCA"
+      },
+      {
+       "img": "assets/mexiko.jpg",
+       "kicker": "STAR",
+       "artist": "MexikoDro",
+       "line": "Single · Atlanta producer"
+      },
+      {
+       "img": "assets/mike.jpg",
+       "kicker": "Mt. Misery",
+       "artist": "MIKE",
+       "line": "Single · on 10k"
+      },
+      {
+       "img": "assets/ray.jpg",
+       "kicker": "Who Are You",
+       "artist": "Ray Vaughn",
+       "line": "Single · Long Beach · TDE"
+      },
+      {
+       "img": "assets/stove.jpg",
+       "kicker": "Stained Ceilings (Part 2)",
+       "artist": "Stove God Cooks",
+       "line": "Single · with Pusha T and Swizz Beatz"
+      },
+      {
+       "img": "assets/bnyx.jpg",
+       "kicker": "Motion",
+       "artist": "BNYX",
+       "line": "Single · with Jack Harlow"
       }
      ]
     },
     {
      "type": "question",
      "cat": "Your turn",
-     "question": "Which one<br>wins your<br>weekend?",
-     "sub": "Four new records. Pick one.",
+     "question": "Who are you<br>putting your<br>friends on to?",
+     "sub": "One new artist everyone should hear.",
      "imgs": [
-      "assets/visions.jpg",
-      "assets/mocontrol.jpg",
-      "assets/morningwalk.jpg",
-      "assets/apex.jpg"
+      "assets/eem.jpg",
+      "assets/mexiko.jpg",
+      "assets/mike.jpg",
+      "assets/ray.jpg",
+      "assets/stove.jpg"
      ],
-     "placeholder": "I'm starting with...",
-     "ask": "Which cover pulled you in?"
+     "ask": "Drop one name below",
+     "placeholder": "Everyone needs to hear..."
     }
    ]
   }
