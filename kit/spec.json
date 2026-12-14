@@ -1,43 +1,82 @@
 {
  "posts": [
   {
-   "id": "2026-12-13",
-   "caption": "Two votes from Friday's drops 👇\n\nKid Cudi went full dance mode as RAGER, Noah Kahan put his Great Divide tour on a live album, and Larry June linked with Jake One for A Morning Walk. Underground, xaviersobased, sosocamo and Atlanta producer MexikoDro all dropped the same day.\n\nPick one on each slide, then tell us your most played song of 2026.\n\nRiffex is where fans back artists early and trade collectibles with other fans. The beta is open, link in bio.\n\n#pickone #newmusicfriday #kidcudi #noahkahan #undergroundmusic",
+   "id": "2026-12-14",
    "slides": [
     {
-     "type": "pick",
-     "cat": "Pick one",
-     "title": "Friday's big three.<br>Pick one.",
-     "sub": "All out Dec 11",
-     "panel_note": "1 vote each",
-     "ask": "Cudi, Noah or Larry?",
-     "items": [
-      {"img": "assets/visions.jpg", "artist": "Kid Cudi", "title": "VISIONS IN THE NIGHT"},
-      {"img": "assets/greatdivide.jpg", "artist": "Noah Kahan", "title": "Live From The Great Divide"},
-      {"img": "assets/morningwalk.jpg", "artist": "Larry June & Jake One", "title": "A Morning Walk"}
+     "type": "ranked",
+     "cat": "This week",
+     "title": "The week in music",
+     "top": 380,
+     "sub": "Four things from the last seven days",
+     "ask": "Which one did you catch?",
+     "rows": [
+      {"img": "assets/fallOff.jpg", "headline": "J. Cole played his first stadium show", "line": "Johannesburg · Sat Dec 12"},
+      {"img": "assets/onlyvice.jpg", "headline": "The Weeknd at The Game Awards", "line": "GTA VI songs with Michael McDonald"},
+      {"img": "assets/madvillainy.jpg", "headline": "MF DOOM is in the Avengers teaser", "line": "All Caps plays over Doctor Doom"},
+      {"img": "assets/mountmarci.jpg", "headline": "Roc Marciano dropped a new album", "line": "Album · Q-Tip on Taxidermy"}
      ]
     },
     {
-     "type": "pick",
-     "cat": "Pick one",
-     "title": "Underground.<br>Pick one.",
-     "sub": "Three you might have missed this Friday",
-     "panel_note": "1 vote each",
-     "ask": "Which one stays in your rotation?",
-     "items": [
-      {"img": "assets/mocontrol.jpg", "artist": "xaviersobased", "title": "Mo Control aka Moken Trol"},
-      {"img": "assets/apex.jpg", "artist": "sosocamo", "title": "apex"},
-      {"img": "assets/star.jpg", "artist": "MexikoDro", "title": "STAR"}
-     ]
+     "type": "number",
+     "cat": "This week",
+     "big": "75K",
+     "img": "assets/fallOff.jpg",
+     "headline": "fans at J. Cole's first<br>stadium show",
+     "sub": "The last night of The Fall-Off Tour, and his first South Africa show since 2016.",
+     "ask": "Did you watch the stream?"
+    },
+    {
+     "type": "hero",
+     "cat": "Rising",
+     "img": "assets/4sho.jpg",
+     "chip": "lordkez",
+     "kicker": "Opened for J. Cole",
+     "headline": "lordkez",
+     "line": "South African R&B singer. She opened the Joburg stadium show with Bas, EARTHGANG and JID.",
+     "play": "4SHO with Kwesta · out now",
+     "ask": "Who else should we hear from SA?"
+    },
+    {
+     "type": "hero",
+     "cat": "This week",
+     "img": "assets/onlyvice.jpg",
+     "chip": "The Weeknd",
+     "kicker": "The Game Awards · Dec 10",
+     "headline": "GTA VI, played live",
+     "line": "The Weeknd opened the show with My Only Vice, then Michael McDonald joined him for Starting From Zero. First time either song was played live.",
+     "play": "My Only Vice · out now",
+     "ask": "Which GTA VI song is your favorite?"
+    },
+    {
+     "type": "hero",
+     "cat": "This week",
+     "img": "assets/madvillainy.jpg",
+     "chip": "MF DOOM",
+     "kicker": "Avengers: Doomsday",
+     "headline": "All Caps, in a Marvel teaser",
+     "line": "Madvillain's All Caps plays over Doctor Doom in the new countdown teaser. The movie opens Friday, Dec 18.",
+     "ask": "What's your favorite DOOM verse?"
+    },
+    {
+     "type": "hero",
+     "cat": "Underground",
+     "img": "assets/mountmarci.jpg",
+     "chip": "Roc Marciano",
+     "kicker": "Out Mon Dec 7",
+     "headline": "Mount Marci II",
+     "line": "The cult favorite of underground rap, back with a sequel to Mt. Marci. Q-Tip raps on Taxidermy.",
+     "play": "Taxidermy feat. Q-Tip · out now",
+     "ask": "Day one Roc fan or first listen?"
     },
     {
      "type": "question",
      "cat": "Your turn",
-     "question": "Your most played<br>song of 2026?",
-     "sub": "The one you had on repeat all year, big or tiny.",
-     "imgs": ["assets/apex.jpg", "assets/visions.jpg", "assets/star.jpg", "assets/greatdivide.jpg", "assets/mocontrol.jpg"],
-     "ask": "Drop it in the comments",
-     "placeholder": "Mine was..."
+     "question": "Who blows up<br>in 2027?",
+     "sub": "Big or tiny. The one you keep telling friends about.",
+     "imgs": ["assets/4sho.jpg", "assets/fallOff.jpg", "assets/mountmarci.jpg", "assets/onlyvice.jpg", "assets/madvillainy.jpg"],
+     "ask": "Name them in the comments",
+     "placeholder": "My pick is..."
     }
    ]
   }
