@@ -1,82 +1,79 @@
 {
  "posts": [
   {
-   "id": "2026-12-14",
+   "id": "2026-12-15",
    "slides": [
     {
-     "type": "ranked",
-     "cat": "This week",
-     "title": "The week in music",
-     "top": 380,
-     "sub": "Four things from the last seven days",
-     "ask": "Which one did you catch?",
-     "rows": [
-      {"img": "assets/fallOff.jpg", "headline": "J. Cole played his first stadium show", "line": "Johannesburg · Sat Dec 12"},
-      {"img": "assets/onlyvice.jpg", "headline": "The Weeknd at The Game Awards", "line": "GTA VI songs with Michael McDonald"},
-      {"img": "assets/madvillainy.jpg", "headline": "MF DOOM is in the Avengers teaser", "line": "All Caps plays over Doctor Doom"},
-      {"img": "assets/mountmarci.jpg", "headline": "Roc Marciano dropped a new album", "line": "Album · Q-Tip on Taxidermy"}
-     ]
+     "type": "hero",
+     "cat": "Up next",
+     "img": "assets/abominable_headline.jpg",
+     "pos": "center top",
+     "chip": "Jeezy & Metro Boomin",
+     "kicker": "This Friday",
+     "headline": "Abominable",
+     "line": "A new Jeezy mixtape with Metro Boomin as executive producer. They announced it Monday night.",
+     "ask": "Which Jeezy era is your favorite?"
     },
     {
-     "type": "number",
-     "cat": "This week",
-     "big": "75K",
-     "img": "assets/fallOff.jpg",
-     "headline": "fans at J. Cole's first<br>stadium show",
-     "sub": "The last night of The Fall-Off Tour, and his first South Africa show since 2016.",
-     "ask": "Did you watch the stream?"
+     "type": "calendar",
+     "cat": "Up next",
+     "title": "Also on<br>the way",
+     "sub": "Two more worth a reminder",
+     "ask": "Which one are you saving a spot for?",
+     "rows": [
+      {
+       "day": "Dec",
+       "date": "18",
+       "img": "assets/werwulf.jpg",
+       "artist": "Robin Carolan",
+       "title": "Werwulf (Original Motion Picture Soundtrack)",
+       "meta": "Soundtrack · 37 songs",
+       "play": "Wynter Waxeth with Ethel Cain · out now"
+      },
+      {
+       "day": "Jan",
+       "date": "29",
+       "img": "assets/chinchilla.jpg",
+       "artist": "CHINCHILLA",
+       "title": "I Swear I Don't Want To Be Sad",
+       "meta": "Debut album · 13 songs"
+      }
+     ],
+     "top": 600
+    },
+    {
+     "type": "hero",
+     "cat": "Up next",
+     "img": "assets/werwulf.jpg",
+     "chip": "Robin Carolan",
+     "kicker": "This Friday",
+     "headline": "Werwulf",
+     "line": "The score for Robert Eggers' werewolf movie, a week before it hits theaters on Christmas Day. Ethel Cain sings on it, all in Middle English.",
+     "play": "Wynter Waxeth with Ethel Cain · out now",
+     "ask": "Seeing Werwulf on Christmas?"
     },
     {
      "type": "hero",
      "cat": "Rising",
-     "img": "assets/4sho.jpg",
-     "chip": "lordkez",
-     "kicker": "Opened for J. Cole",
-     "headline": "lordkez",
-     "line": "South African R&B singer. She opened the Joburg stadium show with Bas, EARTHGANG and JID.",
-     "play": "4SHO with Kwesta · out now",
-     "ask": "Who else should we hear from SA?"
-    },
-    {
-     "type": "hero",
-     "cat": "This week",
-     "img": "assets/onlyvice.jpg",
-     "chip": "The Weeknd",
-     "kicker": "The Game Awards · Dec 10",
-     "headline": "GTA VI, played live",
-     "line": "The Weeknd opened the show with My Only Vice, then Michael McDonald joined him for Starting From Zero. First time either song was played live.",
-     "play": "My Only Vice · out now",
-     "ask": "Which GTA VI song is your favorite?"
-    },
-    {
-     "type": "hero",
-     "cat": "This week",
-     "img": "assets/madvillainy.jpg",
-     "chip": "MF DOOM",
-     "kicker": "Avengers: Doomsday",
-     "headline": "All Caps, in a Marvel teaser",
-     "line": "Madvillain's All Caps plays over Doctor Doom in the new countdown teaser. The movie opens Friday, Dec 18.",
-     "ask": "What's your favorite DOOM verse?"
-    },
-    {
-     "type": "hero",
-     "cat": "Underground",
-     "img": "assets/mountmarci.jpg",
-     "chip": "Roc Marciano",
-     "kicker": "Out Mon Dec 7",
-     "headline": "Mount Marci II",
-     "line": "The cult favorite of underground rap, back with a sequel to Mt. Marci. Q-Tip raps on Taxidermy.",
-     "play": "Taxidermy feat. Q-Tip · out now",
-     "ask": "Day one Roc fan or first listen?"
+     "img": "assets/chinchilla.jpg",
+     "chip": "CHINCHILLA",
+     "kicker": "Friday, Jan 29",
+     "headline": "I Swear I Don't Want To Be Sad",
+     "size": 64,
+     "line": "The London singer and producer's first full album, out on her own label.",
+     "ask": "Have you heard CHINCHILLA yet?"
     },
     {
      "type": "question",
      "cat": "Your turn",
-     "question": "Who blows up<br>in 2027?",
-     "sub": "Big or tiny. The one you keep telling friends about.",
-     "imgs": ["assets/4sho.jpg", "assets/fallOff.jpg", "assets/mountmarci.jpg", "assets/onlyvice.jpg", "assets/madvillainy.jpg"],
+     "question": "Whose album<br>are you waiting<br>on for 2027?",
+     "sub": "The one you'd clear your whole day for.",
+     "imgs": [
+      "assets/werwulf.jpg",
+      "assets/chinchilla.jpg"
+     ],
      "ask": "Name them in the comments",
-     "placeholder": "My pick is..."
+     "placeholder": "The one I'm waiting on..."
     }
    ]
   }
