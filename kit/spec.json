@@ -1,79 +1,172 @@
 {
  "posts": [
   {
-   "id": "2026-12-15",
+   "id": "2026-12-16",
+   "caption": "A year ago this week, the deluxes and mixtapes kept coming 🔁\n\nPolo G turned Hood Poet into a 40 song deluxe with G Herbo on Gangsta Graduation. Atlanta's Marco Plus gave his August album a Survivor's Cut with Smino and Boldy James, Theo Bleak put out Bargaining, a mixtape about a year of grief that Stereogum made its Album of the Week, and Dave East brought his EASTMIX freestyles to streaming.\n\nWhich one did you have on repeat?\n\nRiffex is where fans back the artists they find early and trade collectibles with other fans. Try the beta, link in bio.\n\n#rewind #polog #marcoplus #theobleak #daveeast",
+   "tags": {
+    "2": [
+     {
+      "handle": "itsmarcoplus",
+      "artist": "Marco Plus"
+     }
+    ],
+    "1": [
+     {
+      "handle": "polo.capalot",
+      "artist": "Polo G"
+     }
+    ]
+   },
    "slides": [
     {
-     "type": "hero",
-     "cat": "Up next",
-     "img": "assets/abominable_headline.jpg",
-     "pos": "center top",
-     "chip": "Jeezy & Metro Boomin",
-     "kicker": "This Friday",
-     "headline": "Abominable",
-     "line": "A new Jeezy mixtape with Metro Boomin as executive producer. They announced it Monday night.",
-     "ask": "Which Jeezy era is your favorite?"
-    },
-    {
-     "type": "calendar",
-     "cat": "Up next",
-     "title": "Also on<br>the way",
-     "sub": "Two more worth a reminder",
-     "ask": "Which one are you saving a spot for?",
-     "rows": [
+     "type": "carousel",
+     "cat": "Rewind",
+     "title": "A year ago<br>this week",
+     "sub": "Out Dec 18 and 19, 2025",
+     "index": 0,
+     "ask": "Which Polo G song do you still run back?",
+     "items": [
       {
-       "day": "Dec",
-       "date": "18",
-       "img": "assets/werwulf.jpg",
-       "artist": "Robin Carolan",
-       "title": "Werwulf (Original Motion Picture Soundtrack)",
-       "meta": "Soundtrack · 37 songs",
-       "play": "Wynter Waxeth with Ethel Cain · out now"
+       "img": "assets/polog.jpg",
+       "kicker": "Hood Poet Black Heart Edition",
+       "artist": "Polo G",
+       "line": "Deluxe · 40 songs · feat. G Herbo"
       },
       {
-       "day": "Jan",
-       "date": "29",
-       "img": "assets/chinchilla.jpg",
-       "artist": "CHINCHILLA",
-       "title": "I Swear I Don't Want To Be Sad",
-       "meta": "Debut album · 13 songs"
+       "img": "assets/marcoplus.jpg",
+       "kicker": "MARCO PLUS vs. tha Underworld: Survivor’s Cut",
+       "artist": "Marco Plus",
+       "line": "Deluxe · 24 songs · feat. Smino, Boldy James"
+      },
+      {
+       "img": "assets/theobleak.jpg",
+       "kicker": "Bargaining",
+       "artist": "Theo Bleak",
+       "line": "Mixtape · 14 songs"
+      },
+      {
+       "img": "assets/daveeast.jpg",
+       "kicker": "EASTMIX, Vol. 1",
+       "artist": "Dave East",
+       "line": "Mixtape · 10 songs"
       }
-     ],
-     "top": 600
+     ]
     },
     {
-     "type": "hero",
-     "cat": "Up next",
-     "img": "assets/werwulf.jpg",
-     "chip": "Robin Carolan",
-     "kicker": "This Friday",
-     "headline": "Werwulf",
-     "line": "The score for Robert Eggers' werewolf movie, a week before it hits theaters on Christmas Day. Ethel Cain sings on it, all in Middle English.",
-     "play": "Wynter Waxeth with Ethel Cain · out now",
-     "ask": "Seeing Werwulf on Christmas?"
+     "type": "carousel",
+     "cat": "Rewind",
+     "title": "A year ago<br>this week",
+     "sub": "Out Dec 18 and 19, 2025",
+     "index": 1,
+     "ask": "Who had Marco Plus on their radar?",
+     "items": [
+      {
+       "img": "assets/polog.jpg",
+       "kicker": "Hood Poet Black Heart Edition",
+       "artist": "Polo G",
+       "line": "Deluxe · 40 songs · feat. G Herbo"
+      },
+      {
+       "img": "assets/marcoplus.jpg",
+       "kicker": "MARCO PLUS vs. tha Underworld: Survivor’s Cut",
+       "artist": "Marco Plus",
+       "line": "Deluxe · 24 songs · feat. Smino, Boldy James"
+      },
+      {
+       "img": "assets/theobleak.jpg",
+       "kicker": "Bargaining",
+       "artist": "Theo Bleak",
+       "line": "Mixtape · 14 songs"
+      },
+      {
+       "img": "assets/daveeast.jpg",
+       "kicker": "EASTMIX, Vol. 1",
+       "artist": "Dave East",
+       "line": "Mixtape · 10 songs"
+      }
+     ]
     },
     {
-     "type": "hero",
-     "cat": "Rising",
-     "img": "assets/chinchilla.jpg",
-     "chip": "CHINCHILLA",
-     "kicker": "Friday, Jan 29",
-     "headline": "I Swear I Don't Want To Be Sad",
-     "size": 64,
-     "line": "The London singer and producer's first full album, out on her own label.",
-     "ask": "Have you heard CHINCHILLA yet?"
+     "type": "carousel",
+     "cat": "Rewind",
+     "title": "A year ago<br>this week",
+     "sub": "Out Dec 18 and 19, 2025",
+     "index": 2,
+     "ask": "Who else needs to hear Theo Bleak?",
+     "items": [
+      {
+       "img": "assets/polog.jpg",
+       "kicker": "Hood Poet Black Heart Edition",
+       "artist": "Polo G",
+       "line": "Deluxe · 40 songs · feat. G Herbo"
+      },
+      {
+       "img": "assets/marcoplus.jpg",
+       "kicker": "MARCO PLUS vs. tha Underworld: Survivor’s Cut",
+       "artist": "Marco Plus",
+       "line": "Deluxe · 24 songs · feat. Smino, Boldy James"
+      },
+      {
+       "img": "assets/theobleak.jpg",
+       "kicker": "Bargaining",
+       "artist": "Theo Bleak",
+       "line": "Mixtape · 14 songs"
+      },
+      {
+       "img": "assets/daveeast.jpg",
+       "kicker": "EASTMIX, Vol. 1",
+       "artist": "Dave East",
+       "line": "Mixtape · 10 songs"
+      }
+     ]
+    },
+    {
+     "type": "carousel",
+     "cat": "Rewind",
+     "title": "A year ago<br>this week",
+     "sub": "Out Dec 18 and 19, 2025",
+     "index": 3,
+     "ask": "Which EASTMIX beat is your favorite?",
+     "items": [
+      {
+       "img": "assets/polog.jpg",
+       "kicker": "Hood Poet Black Heart Edition",
+       "artist": "Polo G",
+       "line": "Deluxe · 40 songs · feat. G Herbo"
+      },
+      {
+       "img": "assets/marcoplus.jpg",
+       "kicker": "MARCO PLUS vs. tha Underworld: Survivor’s Cut",
+       "artist": "Marco Plus",
+       "line": "Deluxe · 24 songs · feat. Smino, Boldy James"
+      },
+      {
+       "img": "assets/theobleak.jpg",
+       "kicker": "Bargaining",
+       "artist": "Theo Bleak",
+       "line": "Mixtape · 14 songs"
+      },
+      {
+       "img": "assets/daveeast.jpg",
+       "kicker": "EASTMIX, Vol. 1",
+       "artist": "Dave East",
+       "line": "Mixtape · 10 songs"
+      }
+     ]
     },
     {
      "type": "question",
      "cat": "Your turn",
-     "question": "Whose album<br>are you waiting<br>on for 2027?",
-     "sub": "The one you'd clear your whole day for.",
+     "question": "What carried<br>your December<br>last year?",
+     "sub": "The album you had on repeat a year ago.",
      "imgs": [
-      "assets/werwulf.jpg",
-      "assets/chinchilla.jpg"
+      "assets/polog.jpg",
+      "assets/marcoplus.jpg",
+      "assets/theobleak.jpg",
+      "assets/daveeast.jpg"
      ],
-     "ask": "Name them in the comments",
-     "placeholder": "The one I'm waiting on..."
+     "ask": "Name it in the comments",
+     "placeholder": "Mine was..."
     }
    ]
   }
