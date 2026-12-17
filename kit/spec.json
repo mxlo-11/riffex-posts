@@ -1,172 +1,233 @@
 {
  "posts": [
   {
-   "id": "2026-12-16",
-   "caption": "A year ago this week, the deluxes and mixtapes kept coming 🔁\n\nPolo G turned Hood Poet into a 40 song deluxe with G Herbo on Gangsta Graduation. Atlanta's Marco Plus gave his August album a Survivor's Cut with Smino and Boldy James, Theo Bleak put out Bargaining, a mixtape about a year of grief that Stereogum made its Album of the Week, and Dave East brought his EASTMIX freestyles to streaming.\n\nWhich one did you have on repeat?\n\nRiffex is where fans back the artists they find early and trade collectibles with other fans. Try the beta, link in bio.\n\n#rewind #polog #marcoplus #theobleak #daveeast",
-   "tags": {
-    "2": [
-     {
-      "handle": "itsmarcoplus",
-      "artist": "Marco Plus"
-     }
-    ],
-    "1": [
-     {
-      "handle": "polo.capalot",
-      "artist": "Polo G"
-     }
-    ]
-   },
+   "id": "2026-12-17",
+   "caption": "",
    "slides": [
     {
+     "type": "hero",
+     "cat": "Rising",
+     "img": "assets/offtheground.jpg",
+     "chip": "Loe Shimmy",
+     "kicker": "New song · Dec 14",
+     "headline": "Off The Ground",
+     "line": "Complex just named his Pretty Girlz Run the World the best underground rap album of 2026.",
+     "ask": "Does Loe Shimmy get your No. 1 too?"
+    },
+    {
      "type": "carousel",
-     "cat": "Rewind",
-     "title": "A year ago<br>this week",
-     "sub": "Out Dec 18 and 19, 2025",
+     "cat": "Rising",
+     "title": "More of 2026's<br>underground best",
+     "sub": "From Complex's top 25, out Dec 16",
      "index": 0,
-     "ask": "Which Polo G song do you still run back?",
      "items": [
       {
-       "img": "assets/polog.jpg",
-       "kicker": "Hood Poet Black Heart Edition",
-       "artist": "Polo G",
-       "line": "Deluxe · 40 songs · feat. G Herbo"
+       "img": "assets/pz.jpg",
+       "kicker": "No. 2 · No Turning Back",
+       "artist": "Pz'",
+       "line": "EP · 9 songs · ØWAY, Atlanta"
       },
       {
-       "img": "assets/marcoplus.jpg",
-       "kicker": "MARCO PLUS vs. tha Underworld: Survivor’s Cut",
-       "artist": "Marco Plus",
-       "line": "Deluxe · 24 songs · feat. Smino, Boldy James"
+       "img": "assets/babychief.jpg",
+       "kicker": "No. 3 · Rise Against My Broken Odds",
+       "artist": "BabyChiefDoit",
+       "line": "Album · 17 songs · Chicago"
       },
       {
-       "img": "assets/theobleak.jpg",
-       "kicker": "Bargaining",
-       "artist": "Theo Bleak",
-       "line": "Mixtape · 14 songs"
+       "img": "assets/slayr.jpg",
+       "kicker": "No. 4 · Half Blood (BloodLuxe)",
+       "artist": "slayr",
+       "line": "Deluxe · Philadelphia"
       },
       {
-       "img": "assets/daveeast.jpg",
-       "kicker": "EASTMIX, Vol. 1",
-       "artist": "Dave East",
-       "line": "Mixtape · 10 songs"
+       "img": "assets/bronson.jpg",
+       "kicker": "No. 6 · PLANET FROG",
+       "artist": "Action Bronson",
+       "line": "Album · feat. Lil Yachty, Paul Wall"
+      },
+      {
+       "img": "assets/keef.jpg",
+       "kicker": "No. 18 · Skeletor",
+       "artist": "Chief Keef",
+       "line": "Album · 14 songs"
       }
-     ]
+     ],
+     "ask": "Which one did you sleep on?"
     },
     {
      "type": "carousel",
-     "cat": "Rewind",
-     "title": "A year ago<br>this week",
-     "sub": "Out Dec 18 and 19, 2025",
+     "cat": "Rising",
+     "title": "More of 2026's<br>underground best",
+     "sub": "From Complex's top 25, out Dec 16",
      "index": 1,
-     "ask": "Who had Marco Plus on their radar?",
      "items": [
       {
-       "img": "assets/polog.jpg",
-       "kicker": "Hood Poet Black Heart Edition",
-       "artist": "Polo G",
-       "line": "Deluxe · 40 songs · feat. G Herbo"
+       "img": "assets/pz.jpg",
+       "kicker": "No. 2 · No Turning Back",
+       "artist": "Pz'",
+       "line": "EP · 9 songs · ØWAY, Atlanta"
       },
       {
-       "img": "assets/marcoplus.jpg",
-       "kicker": "MARCO PLUS vs. tha Underworld: Survivor’s Cut",
-       "artist": "Marco Plus",
-       "line": "Deluxe · 24 songs · feat. Smino, Boldy James"
+       "img": "assets/babychief.jpg",
+       "kicker": "No. 3 · Rise Against My Broken Odds",
+       "artist": "BabyChiefDoit",
+       "line": "Album · 17 songs · Chicago"
       },
       {
-       "img": "assets/theobleak.jpg",
-       "kicker": "Bargaining",
-       "artist": "Theo Bleak",
-       "line": "Mixtape · 14 songs"
+       "img": "assets/slayr.jpg",
+       "kicker": "No. 4 · Half Blood (BloodLuxe)",
+       "artist": "slayr",
+       "line": "Deluxe · Philadelphia"
       },
       {
-       "img": "assets/daveeast.jpg",
-       "kicker": "EASTMIX, Vol. 1",
-       "artist": "Dave East",
-       "line": "Mixtape · 10 songs"
+       "img": "assets/bronson.jpg",
+       "kicker": "No. 6 · PLANET FROG",
+       "artist": "Action Bronson",
+       "line": "Album · feat. Lil Yachty, Paul Wall"
+      },
+      {
+       "img": "assets/keef.jpg",
+       "kicker": "No. 18 · Skeletor",
+       "artist": "Chief Keef",
+       "line": "Album · 14 songs"
       }
-     ]
+     ],
+     "ask": "Which one did you sleep on?"
     },
     {
      "type": "carousel",
-     "cat": "Rewind",
-     "title": "A year ago<br>this week",
-     "sub": "Out Dec 18 and 19, 2025",
+     "cat": "Rising",
+     "title": "More of 2026's<br>underground best",
+     "sub": "From Complex's top 25, out Dec 16",
      "index": 2,
-     "ask": "Who else needs to hear Theo Bleak?",
      "items": [
       {
-       "img": "assets/polog.jpg",
-       "kicker": "Hood Poet Black Heart Edition",
-       "artist": "Polo G",
-       "line": "Deluxe · 40 songs · feat. G Herbo"
+       "img": "assets/pz.jpg",
+       "kicker": "No. 2 · No Turning Back",
+       "artist": "Pz'",
+       "line": "EP · 9 songs · ØWAY, Atlanta"
       },
       {
-       "img": "assets/marcoplus.jpg",
-       "kicker": "MARCO PLUS vs. tha Underworld: Survivor’s Cut",
-       "artist": "Marco Plus",
-       "line": "Deluxe · 24 songs · feat. Smino, Boldy James"
+       "img": "assets/babychief.jpg",
+       "kicker": "No. 3 · Rise Against My Broken Odds",
+       "artist": "BabyChiefDoit",
+       "line": "Album · 17 songs · Chicago"
       },
       {
-       "img": "assets/theobleak.jpg",
-       "kicker": "Bargaining",
-       "artist": "Theo Bleak",
-       "line": "Mixtape · 14 songs"
+       "img": "assets/slayr.jpg",
+       "kicker": "No. 4 · Half Blood (BloodLuxe)",
+       "artist": "slayr",
+       "line": "Deluxe · Philadelphia"
       },
       {
-       "img": "assets/daveeast.jpg",
-       "kicker": "EASTMIX, Vol. 1",
-       "artist": "Dave East",
-       "line": "Mixtape · 10 songs"
+       "img": "assets/bronson.jpg",
+       "kicker": "No. 6 · PLANET FROG",
+       "artist": "Action Bronson",
+       "line": "Album · feat. Lil Yachty, Paul Wall"
+      },
+      {
+       "img": "assets/keef.jpg",
+       "kicker": "No. 18 · Skeletor",
+       "artist": "Chief Keef",
+       "line": "Album · 14 songs"
       }
-     ]
+     ],
+     "ask": "Which one did you sleep on?"
     },
     {
      "type": "carousel",
-     "cat": "Rewind",
-     "title": "A year ago<br>this week",
-     "sub": "Out Dec 18 and 19, 2025",
+     "cat": "Rising",
+     "title": "More of 2026's<br>underground best",
+     "sub": "From Complex's top 25, out Dec 16",
      "index": 3,
-     "ask": "Which EASTMIX beat is your favorite?",
      "items": [
       {
-       "img": "assets/polog.jpg",
-       "kicker": "Hood Poet Black Heart Edition",
-       "artist": "Polo G",
-       "line": "Deluxe · 40 songs · feat. G Herbo"
+       "img": "assets/pz.jpg",
+       "kicker": "No. 2 · No Turning Back",
+       "artist": "Pz'",
+       "line": "EP · 9 songs · ØWAY, Atlanta"
       },
       {
-       "img": "assets/marcoplus.jpg",
-       "kicker": "MARCO PLUS vs. tha Underworld: Survivor’s Cut",
-       "artist": "Marco Plus",
-       "line": "Deluxe · 24 songs · feat. Smino, Boldy James"
+       "img": "assets/babychief.jpg",
+       "kicker": "No. 3 · Rise Against My Broken Odds",
+       "artist": "BabyChiefDoit",
+       "line": "Album · 17 songs · Chicago"
       },
       {
-       "img": "assets/theobleak.jpg",
-       "kicker": "Bargaining",
-       "artist": "Theo Bleak",
-       "line": "Mixtape · 14 songs"
+       "img": "assets/slayr.jpg",
+       "kicker": "No. 4 · Half Blood (BloodLuxe)",
+       "artist": "slayr",
+       "line": "Deluxe · Philadelphia"
       },
       {
-       "img": "assets/daveeast.jpg",
-       "kicker": "EASTMIX, Vol. 1",
-       "artist": "Dave East",
-       "line": "Mixtape · 10 songs"
+       "img": "assets/bronson.jpg",
+       "kicker": "No. 6 · PLANET FROG",
+       "artist": "Action Bronson",
+       "line": "Album · feat. Lil Yachty, Paul Wall"
+      },
+      {
+       "img": "assets/keef.jpg",
+       "kicker": "No. 18 · Skeletor",
+       "artist": "Chief Keef",
+       "line": "Album · 14 songs"
       }
-     ]
+     ],
+     "ask": "Which one did you sleep on?"
+    },
+    {
+     "type": "carousel",
+     "cat": "Rising",
+     "title": "More of 2026's<br>underground best",
+     "sub": "From Complex's top 25, out Dec 16",
+     "index": 4,
+     "items": [
+      {
+       "img": "assets/pz.jpg",
+       "kicker": "No. 2 · No Turning Back",
+       "artist": "Pz'",
+       "line": "EP · 9 songs · ØWAY, Atlanta"
+      },
+      {
+       "img": "assets/babychief.jpg",
+       "kicker": "No. 3 · Rise Against My Broken Odds",
+       "artist": "BabyChiefDoit",
+       "line": "Album · 17 songs · Chicago"
+      },
+      {
+       "img": "assets/slayr.jpg",
+       "kicker": "No. 4 · Half Blood (BloodLuxe)",
+       "artist": "slayr",
+       "line": "Deluxe · Philadelphia"
+      },
+      {
+       "img": "assets/bronson.jpg",
+       "kicker": "No. 6 · PLANET FROG",
+       "artist": "Action Bronson",
+       "line": "Album · feat. Lil Yachty, Paul Wall"
+      },
+      {
+       "img": "assets/keef.jpg",
+       "kicker": "No. 18 · Skeletor",
+       "artist": "Chief Keef",
+       "line": "Album · 14 songs"
+      }
+     ],
+     "ask": "Which one did you sleep on?"
     },
     {
      "type": "question",
      "cat": "Your turn",
-     "question": "What carried<br>your December<br>last year?",
-     "sub": "The album you had on repeat a year ago.",
+     "question": "Which album<br>got left<br>off?",
+     "sub": "The underground record from 2026 that should've made the list.",
      "imgs": [
-      "assets/polog.jpg",
-      "assets/marcoplus.jpg",
-      "assets/theobleak.jpg",
-      "assets/daveeast.jpg"
+      "assets/offtheground.jpg",
+      "assets/pz.jpg",
+      "assets/babychief.jpg",
+      "assets/slayr.jpg",
+      "assets/bronson.jpg"
      ],
-     "ask": "Name it in the comments",
-     "placeholder": "Mine was..."
+     "placeholder": "They slept on...",
+     "ask": "Drop it in the comments"
     }
    ]
   }
