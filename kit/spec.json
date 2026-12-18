@@ -1,233 +1,158 @@
 {
  "posts": [
   {
-   "id": "2026-12-17",
+   "id": "2026-12-18",
    "caption": "",
    "slides": [
     {
-     "type": "hero",
-     "cat": "Rising",
-     "img": "assets/offtheground.jpg",
-     "chip": "Loe Shimmy",
-     "kicker": "New song · Dec 14",
-     "headline": "Off The Ground",
-     "line": "Complex just named his Pretty Girlz Run the World the best underground rap album of 2026.",
-     "ask": "Does Loe Shimmy get your No. 1 too?"
-    },
-    {
      "type": "carousel",
-     "cat": "Rising",
-     "title": "More of 2026's<br>underground best",
-     "sub": "From Complex's top 25, out Dec 16",
+     "cat": "The Drop",
+     "title": "New this Friday",
+     "sub": "Swipe through what just came out",
      "index": 0,
+     "ask": "Is this going on your holiday playlist?",
      "items": [
       {
-       "img": "assets/pz.jpg",
-       "kicker": "No. 2 · No Turning Back",
-       "artist": "Pz'",
-       "line": "EP · 9 songs · ØWAY, Atlanta"
+       "img": "assets/snoop.jpg",
+       "kicker": "Oh Christmas Trees",
+       "artist": "Snoop Dogg",
+       "line": "Christmas album · 9 songs · Death Row"
       },
       {
-       "img": "assets/babychief.jpg",
-       "kicker": "No. 3 · Rise Against My Broken Odds",
-       "artist": "BabyChiefDoit",
-       "line": "Album · 17 songs · Chicago"
+       "img": "assets/straightedge.jpg",
+       "kicker": "Straight Edge",
+       "artist": "2slimey",
+       "line": "Album · 17 songs · Oklahoma"
       },
       {
-       "img": "assets/slayr.jpg",
-       "kicker": "No. 4 · Half Blood (BloodLuxe)",
-       "artist": "slayr",
-       "line": "Deluxe · Philadelphia"
+       "img": "assets/lightyear.jpg",
+       "kicker": "Light Year",
+       "artist": "The Chainsmokers",
+       "line": "EP · 4 songs · on their own label"
       },
       {
-       "img": "assets/bronson.jpg",
-       "kicker": "No. 6 · PLANET FROG",
-       "artist": "Action Bronson",
-       "line": "Album · feat. Lil Yachty, Paul Wall"
-      },
-      {
-       "img": "assets/keef.jpg",
-       "kicker": "No. 18 · Skeletor",
-       "artist": "Chief Keef",
-       "line": "Album · 14 songs"
+       "img": "assets/yallah.jpg",
+       "kicker": "Yallâh",
+       "artist": "Hawsa",
+       "line": "Album · 10 songs · London"
       }
-     ],
-     "ask": "Which one did you sleep on?"
+     ]
     },
     {
      "type": "carousel",
-     "cat": "Rising",
-     "title": "More of 2026's<br>underground best",
-     "sub": "From Complex's top 25, out Dec 16",
+     "cat": "The Drop",
+     "title": "New this Friday",
+     "sub": "Swipe through what just came out",
      "index": 1,
+     "ask": "First time hearing 2slimey?",
      "items": [
       {
-       "img": "assets/pz.jpg",
-       "kicker": "No. 2 · No Turning Back",
-       "artist": "Pz'",
-       "line": "EP · 9 songs · ØWAY, Atlanta"
+       "img": "assets/snoop.jpg",
+       "kicker": "Oh Christmas Trees",
+       "artist": "Snoop Dogg",
+       "line": "Christmas album · 9 songs · Death Row"
       },
       {
-       "img": "assets/babychief.jpg",
-       "kicker": "No. 3 · Rise Against My Broken Odds",
-       "artist": "BabyChiefDoit",
-       "line": "Album · 17 songs · Chicago"
+       "img": "assets/straightedge.jpg",
+       "kicker": "Straight Edge",
+       "artist": "2slimey",
+       "line": "Album · 17 songs · Oklahoma"
       },
       {
-       "img": "assets/slayr.jpg",
-       "kicker": "No. 4 · Half Blood (BloodLuxe)",
-       "artist": "slayr",
-       "line": "Deluxe · Philadelphia"
+       "img": "assets/lightyear.jpg",
+       "kicker": "Light Year",
+       "artist": "The Chainsmokers",
+       "line": "EP · 4 songs · on their own label"
       },
       {
-       "img": "assets/bronson.jpg",
-       "kicker": "No. 6 · PLANET FROG",
-       "artist": "Action Bronson",
-       "line": "Album · feat. Lil Yachty, Paul Wall"
-      },
-      {
-       "img": "assets/keef.jpg",
-       "kicker": "No. 18 · Skeletor",
-       "artist": "Chief Keef",
-       "line": "Album · 14 songs"
+       "img": "assets/yallah.jpg",
+       "kicker": "Yallâh",
+       "artist": "Hawsa",
+       "line": "Album · 10 songs · London"
       }
-     ],
-     "ask": "Which one did you sleep on?"
+     ]
     },
     {
      "type": "carousel",
-     "cat": "Rising",
-     "title": "More of 2026's<br>underground best",
-     "sub": "From Complex's top 25, out Dec 16",
+     "cat": "The Drop",
+     "title": "New this Friday",
+     "sub": "Swipe through what just came out",
      "index": 2,
+     "ask": "Still riding with The Chainsmokers?",
      "items": [
       {
-       "img": "assets/pz.jpg",
-       "kicker": "No. 2 · No Turning Back",
-       "artist": "Pz'",
-       "line": "EP · 9 songs · ØWAY, Atlanta"
+       "img": "assets/snoop.jpg",
+       "kicker": "Oh Christmas Trees",
+       "artist": "Snoop Dogg",
+       "line": "Christmas album · 9 songs · Death Row"
       },
       {
-       "img": "assets/babychief.jpg",
-       "kicker": "No. 3 · Rise Against My Broken Odds",
-       "artist": "BabyChiefDoit",
-       "line": "Album · 17 songs · Chicago"
+       "img": "assets/straightedge.jpg",
+       "kicker": "Straight Edge",
+       "artist": "2slimey",
+       "line": "Album · 17 songs · Oklahoma"
       },
       {
-       "img": "assets/slayr.jpg",
-       "kicker": "No. 4 · Half Blood (BloodLuxe)",
-       "artist": "slayr",
-       "line": "Deluxe · Philadelphia"
+       "img": "assets/lightyear.jpg",
+       "kicker": "Light Year",
+       "artist": "The Chainsmokers",
+       "line": "EP · 4 songs · on their own label"
       },
       {
-       "img": "assets/bronson.jpg",
-       "kicker": "No. 6 · PLANET FROG",
-       "artist": "Action Bronson",
-       "line": "Album · feat. Lil Yachty, Paul Wall"
-      },
-      {
-       "img": "assets/keef.jpg",
-       "kicker": "No. 18 · Skeletor",
-       "artist": "Chief Keef",
-       "line": "Album · 14 songs"
+       "img": "assets/yallah.jpg",
+       "kicker": "Yallâh",
+       "artist": "Hawsa",
+       "line": "Album · 10 songs · London"
       }
-     ],
-     "ask": "Which one did you sleep on?"
+     ]
     },
     {
      "type": "carousel",
-     "cat": "Rising",
-     "title": "More of 2026's<br>underground best",
-     "sub": "From Complex's top 25, out Dec 16",
+     "cat": "The Drop",
+     "title": "New this Friday",
+     "sub": "Swipe through what just came out",
      "index": 3,
+     "ask": "Who's putting Hawsa on first?",
      "items": [
       {
-       "img": "assets/pz.jpg",
-       "kicker": "No. 2 · No Turning Back",
-       "artist": "Pz'",
-       "line": "EP · 9 songs · ØWAY, Atlanta"
+       "img": "assets/snoop.jpg",
+       "kicker": "Oh Christmas Trees",
+       "artist": "Snoop Dogg",
+       "line": "Christmas album · 9 songs · Death Row"
       },
       {
-       "img": "assets/babychief.jpg",
-       "kicker": "No. 3 · Rise Against My Broken Odds",
-       "artist": "BabyChiefDoit",
-       "line": "Album · 17 songs · Chicago"
+       "img": "assets/straightedge.jpg",
+       "kicker": "Straight Edge",
+       "artist": "2slimey",
+       "line": "Album · 17 songs · Oklahoma"
       },
       {
-       "img": "assets/slayr.jpg",
-       "kicker": "No. 4 · Half Blood (BloodLuxe)",
-       "artist": "slayr",
-       "line": "Deluxe · Philadelphia"
+       "img": "assets/lightyear.jpg",
+       "kicker": "Light Year",
+       "artist": "The Chainsmokers",
+       "line": "EP · 4 songs · on their own label"
       },
       {
-       "img": "assets/bronson.jpg",
-       "kicker": "No. 6 · PLANET FROG",
-       "artist": "Action Bronson",
-       "line": "Album · feat. Lil Yachty, Paul Wall"
-      },
-      {
-       "img": "assets/keef.jpg",
-       "kicker": "No. 18 · Skeletor",
-       "artist": "Chief Keef",
-       "line": "Album · 14 songs"
+       "img": "assets/yallah.jpg",
+       "kicker": "Yallâh",
+       "artist": "Hawsa",
+       "line": "Album · 10 songs · London"
       }
-     ],
-     "ask": "Which one did you sleep on?"
-    },
-    {
-     "type": "carousel",
-     "cat": "Rising",
-     "title": "More of 2026's<br>underground best",
-     "sub": "From Complex's top 25, out Dec 16",
-     "index": 4,
-     "items": [
-      {
-       "img": "assets/pz.jpg",
-       "kicker": "No. 2 · No Turning Back",
-       "artist": "Pz'",
-       "line": "EP · 9 songs · ØWAY, Atlanta"
-      },
-      {
-       "img": "assets/babychief.jpg",
-       "kicker": "No. 3 · Rise Against My Broken Odds",
-       "artist": "BabyChiefDoit",
-       "line": "Album · 17 songs · Chicago"
-      },
-      {
-       "img": "assets/slayr.jpg",
-       "kicker": "No. 4 · Half Blood (BloodLuxe)",
-       "artist": "slayr",
-       "line": "Deluxe · Philadelphia"
-      },
-      {
-       "img": "assets/bronson.jpg",
-       "kicker": "No. 6 · PLANET FROG",
-       "artist": "Action Bronson",
-       "line": "Album · feat. Lil Yachty, Paul Wall"
-      },
-      {
-       "img": "assets/keef.jpg",
-       "kicker": "No. 18 · Skeletor",
-       "artist": "Chief Keef",
-       "line": "Album · 14 songs"
-      }
-     ],
-     "ask": "Which one did you sleep on?"
+     ]
     },
     {
      "type": "question",
      "cat": "Your turn",
-     "question": "Which album<br>got left<br>off?",
-     "sub": "The underground record from 2026 that should've made the list.",
+     "question": "Which one<br>gets your<br>first play?",
+     "sub": "Four new records for holiday week.",
      "imgs": [
-      "assets/offtheground.jpg",
-      "assets/pz.jpg",
-      "assets/babychief.jpg",
-      "assets/slayr.jpg",
-      "assets/bronson.jpg"
+      "assets/snoop.jpg",
+      "assets/straightedge.jpg",
+      "assets/lightyear.jpg",
+      "assets/yallah.jpg"
      ],
-     "placeholder": "They slept on...",
-     "ask": "Drop it in the comments"
+     "placeholder": "I'm starting with...",
+     "ask": "Best cover of the four?"
     }
    ]
   }
