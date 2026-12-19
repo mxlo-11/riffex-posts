@@ -1,158 +1,67 @@
 {
  "posts": [
   {
-   "id": "2026-12-18",
+   "id": "2026-12-19",
    "caption": "",
    "slides": [
     {
-     "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this Friday",
-     "sub": "Swipe through what just came out",
-     "index": 0,
-     "ask": "Is this going on your holiday playlist?",
-     "items": [
-      {
-       "img": "assets/snoop.jpg",
-       "kicker": "Oh Christmas Trees",
-       "artist": "Snoop Dogg",
-       "line": "Christmas album · 9 songs · Death Row"
-      },
-      {
-       "img": "assets/straightedge.jpg",
-       "kicker": "Straight Edge",
-       "artist": "2slimey",
-       "line": "Album · 17 songs · Oklahoma"
-      },
-      {
-       "img": "assets/lightyear.jpg",
-       "kicker": "Light Year",
-       "artist": "The Chainsmokers",
-       "line": "EP · 4 songs · on their own label"
-      },
-      {
-       "img": "assets/yallah.jpg",
-       "kicker": "Yallâh",
-       "artist": "Hawsa",
-       "line": "Album · 10 songs · London"
-      }
-     ]
+     "type": "hero",
+     "cat": "The Wire",
+     "img": "assets/cowboy.jpg",
+     "chip": "Beyoncé",
+     "kicker": "This week",
+     "headline": "The empty box<br>wasn't empty",
+     "line": "Her wooden vinyl crate was sold with \"vinyls not included.\" Buyers opened it to find her records inside.",
+     "ask": "Would you have bought it blind?"
     },
     {
-     "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this Friday",
-     "sub": "Swipe through what just came out",
-     "index": 1,
-     "ask": "First time hearing 2slimey?",
-     "items": [
-      {
-       "img": "assets/snoop.jpg",
-       "kicker": "Oh Christmas Trees",
-       "artist": "Snoop Dogg",
-       "line": "Christmas album · 9 songs · Death Row"
-      },
-      {
-       "img": "assets/straightedge.jpg",
-       "kicker": "Straight Edge",
-       "artist": "2slimey",
-       "line": "Album · 17 songs · Oklahoma"
-      },
-      {
-       "img": "assets/lightyear.jpg",
-       "kicker": "Light Year",
-       "artist": "The Chainsmokers",
-       "line": "EP · 4 songs · on their own label"
-      },
-      {
-       "img": "assets/yallah.jpg",
-       "kicker": "Yallâh",
-       "artist": "Hawsa",
-       "line": "Album · 10 songs · London"
-      }
-     ]
+     "type": "number",
+     "cat": "The Wire",
+     "big": "500",
+     "img": "assets/dil.jpg",
+     "imgs": [
+      "assets/dil.jpg",
+      "assets/bday.jpg"
+     ],
+     "headline": "boxes made.<br>All sold.",
+     "sub": "Every album from Dangerously In Love to Cowboy Carter, some on vinyl for the first time.",
+     "ask": "Which Beyoncé album would you frame?",
+     "big_size": 300
     },
     {
-     "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this Friday",
-     "sub": "Swipe through what just came out",
-     "index": 2,
-     "ask": "Still riding with The Chainsmokers?",
-     "items": [
-      {
-       "img": "assets/snoop.jpg",
-       "kicker": "Oh Christmas Trees",
-       "artist": "Snoop Dogg",
-       "line": "Christmas album · 9 songs · Death Row"
-      },
-      {
-       "img": "assets/straightedge.jpg",
-       "kicker": "Straight Edge",
-       "artist": "2slimey",
-       "line": "Album · 17 songs · Oklahoma"
-      },
-      {
-       "img": "assets/lightyear.jpg",
-       "kicker": "Light Year",
-       "artist": "The Chainsmokers",
-       "line": "EP · 4 songs · on their own label"
-      },
-      {
-       "img": "assets/yallah.jpg",
-       "kicker": "Yallâh",
-       "artist": "Hawsa",
-       "line": "Album · 10 songs · London"
-      }
-     ]
+     "type": "number",
+     "cat": "The Wire",
+     "big": "$948",
+     "big_size": 240,
+     "img": "assets/bday20.jpg",
+     "headline": "and 1 cent:<br>her birthday",
+     "sub": "Born 9/4/81. The box marks 20 years of B'Day.",
+     "ask": "What's your favorite song off B'Day?"
     },
     {
-     "type": "carousel",
-     "cat": "The Drop",
-     "title": "New this Friday",
-     "sub": "Swipe through what just came out",
-     "index": 3,
-     "ask": "Who's putting Hawsa on first?",
-     "items": [
-      {
-       "img": "assets/snoop.jpg",
-       "kicker": "Oh Christmas Trees",
-       "artist": "Snoop Dogg",
-       "line": "Christmas album · 9 songs · Death Row"
-      },
-      {
-       "img": "assets/straightedge.jpg",
-       "kicker": "Straight Edge",
-       "artist": "2slimey",
-       "line": "Album · 17 songs · Oklahoma"
-      },
-      {
-       "img": "assets/lightyear.jpg",
-       "kicker": "Light Year",
-       "artist": "The Chainsmokers",
-       "line": "EP · 4 songs · on their own label"
-      },
-      {
-       "img": "assets/yallah.jpg",
-       "kicker": "Yallâh",
-       "artist": "Hawsa",
-       "line": "Album · 10 songs · London"
-      }
-     ]
+     "type": "hero",
+     "cat": "Rising",
+     "img": "assets/prima.jpg",
+     "chip": "ADÉLA",
+     "kicker": "Debut album",
+     "headline": "PRIMA",
+     "line": "A Slovak born pop newcomer whose first album just got a limited picture disc.",
+     "play": "Nicole Kidman · out now",
+     "ask": "Have you heard ADÉLA yet?"
     },
     {
      "type": "question",
      "cat": "Your turn",
-     "question": "Which one<br>gets your<br>first play?",
-     "sub": "Four new records for holiday week.",
+     "question": "The record<br>you'd never<br>sell?",
+     "sub": "The one on your shelf that's staying forever.",
      "imgs": [
-      "assets/snoop.jpg",
-      "assets/straightedge.jpg",
-      "assets/lightyear.jpg",
-      "assets/yallah.jpg"
+      "assets/prima.jpg",
+      "assets/cowboy.jpg",
+      "assets/dil.jpg",
+      "assets/bday.jpg"
      ],
-     "placeholder": "I'm starting with...",
-     "ask": "Best cover of the four?"
+     "placeholder": "Mine is...",
+     "ask": "Drop it in the comments"
     }
    ]
   }
